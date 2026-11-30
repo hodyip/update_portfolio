@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:40:47+08:00",
-  "generated_at_utc": "2026-11-30T15:40:47+00:00",
+  "generated_at": "2026-12-01T00:40:58+08:00",
+  "generated_at_utc": "2026-11-30T16:40:58+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,98 +10,107 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-11-30T23:40:47+08:00",
-      "invested_pct": 99.6875789,
-      "cash_pct": 0.31242109999999457,
-      "weighted_return_pct": 0.9428121752535176,
-      "position_count": 7,
+      "updated_at": "2026-12-01T00:40:58+08:00",
+      "invested_pct": 99.32954980000001,
+      "cash_pct": 0.6704501999999906,
+      "weighted_return_pct": 0.8385497833567161,
+      "position_count": 8,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 33.0383048,
-          "cost_price": 100.569716806,
-          "current_price": 100.715,
-          "return_pct": 0.14446019999999998
-        },
-        {
-          "code": "TSLA",
-          "name": "特斯拉",
-          "market": "US",
-          "weight_pct": 15.368923200000001,
-          "cost_price": 410.011564429,
-          "current_price": 407.8087,
-          "return_pct": -0.5372688999999999
+          "weight_pct": 33.0759326,
+          "cost_price": 100.569723277,
+          "current_price": 100.7141,
+          "return_pct": 0.14355880000000001
         },
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 15.166043300000002,
-          "cost_price": 50.529971723,
-          "current_price": 51.18,
-          "return_pct": 1.2864212
+          "weight_pct": 15.227985,
+          "cost_price": 50.530297711,
+          "current_price": 51.3101,
+          "return_pct": 1.5432371
         },
         {
           "code": "CHKP",
           "name": "Check Point軟件",
           "market": "US",
-          "weight_pct": 10.5825964,
-          "cost_price": 164.054526412,
-          "current_price": 169.765,
-          "return_pct": 3.4808388000000003
+          "weight_pct": 10.5894329,
+          "cost_price": 164.05302169,
+          "current_price": 169.735,
+          "return_pct": 3.4635012
         },
         {
           "code": "RKLB",
           "name": "Rocket Lab",
           "market": "US",
-          "weight_pct": 10.5713382,
-          "cost_price": 50.334966589,
-          "current_price": 53.81,
-          "return_pct": 6.903815900000001
+          "weight_pct": 10.5579039,
+          "cost_price": 50.333863608,
+          "current_price": 53.7,
+          "return_pct": 6.6876177
+        },
+        {
+          "code": "TSLA",
+          "name": "特斯拉",
+          "market": "US",
+          "weight_pct": 10.0023546,
+          "cost_price": 411.75578843,
+          "current_price": 406.9,
+          "return_pct": -1.1792884
         },
         {
           "code": "KWEB",
           "name": "中國海外互聯網ETF-KraneShares",
           "market": "US",
-          "weight_pct": 9.5151778,
-          "cost_price": 22.585425796,
-          "current_price": 21.9127,
-          "return_pct": -2.9785836
+          "weight_pct": 9.5002902,
+          "cost_price": 22.585695434,
+          "current_price": 21.8633,
+          "return_pct": -3.1984643999999998
         },
         {
           "code": "SOXS",
           "name": "三倍做空半導體ETF-Direxion",
           "market": "US",
-          "weight_pct": 5.4451952,
-          "cost_price": 49.56,
-          "current_price": 49.24,
-          "return_pct": -0.645682
+          "weight_pct": 5.368960400000001,
+          "cost_price": 49.561434484,
+          "current_price": 48.565,
+          "return_pct": -2.0105037
+        },
+        {
+          "code": "SQQQ",
+          "name": "三倍做空納指ETF-ProShares",
+          "market": "US",
+          "weight_pct": 5.0066902,
+          "cost_price": 44.5195,
+          "current_price": 44.585,
+          "return_pct": 0.1471265
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.68757889999999
+          "weight_pct": 99.32954980000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 63.1647211
-        },
-        {
-          "name": "汽車",
-          "weight_pct": 15.368923200000001
+          "weight_pct": 68.1798584
         },
         {
           "name": "計算機",
-          "weight_pct": 10.5825964
+          "weight_pct": 10.5894329
         },
         {
           "name": "國防軍工",
-          "weight_pct": 10.5713382
+          "weight_pct": 10.5579039
+        },
+        {
+          "name": "汽車",
+          "weight_pct": 10.0023546
         }
       ]
     },
@@ -111,29 +120,29 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-11-30T23:40:47+08:00",
+      "updated_at": "2026-12-01T00:40:58+08:00",
       "invested_pct": 100.0,
       "cash_pct": 0.0,
-      "weighted_return_pct": 10.709560272421257,
+      "weighted_return_pct": 11.177446983600596,
       "position_count": 2,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 80.0170476,
+          "weight_pct": 80.3440947,
           "cost_price": 16.039553705,
-          "current_price": 18.22,
-          "return_pct": 13.594183100000002
+          "current_price": 18.355,
+          "return_pct": 14.435852399999998
         },
         {
           "code": "SOXS",
           "name": "三倍做空半導體ETF-Direxion",
           "market": "US",
-          "weight_pct": 19.982952400000002,
+          "weight_pct": 19.6559053,
           "cost_price": 49.6175,
-          "current_price": 49.2001,
-          "return_pct": -0.8412355
+          "current_price": 48.555,
+          "return_pct": -2.1413816
         }
       ],
       "by_market": [
