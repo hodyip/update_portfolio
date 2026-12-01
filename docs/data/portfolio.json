@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T02:40:43+08:00",
-  "generated_at_utc": "2026-12-01T18:40:43+00:00",
+  "generated_at": "2026-12-02T03:40:47+08:00",
+  "generated_at_utc": "2026-12-01T19:40:47+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,17 +10,17 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-02T02:40:42+08:00",
-      "invested_pct": 99.5980774,
-      "cash_pct": 0.401922600000006,
-      "weighted_return_pct": 0.35312191214097494,
+      "updated_at": "2026-12-02T03:40:46+08:00",
+      "invested_pct": 99.5976818,
+      "cash_pct": 0.4023181999999963,
+      "weighted_return_pct": 0.2517138604283661,
       "position_count": 6,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 33.2506526,
+          "weight_pct": 33.2833691,
           "cost_price": 100.246796587,
           "current_price": 100.415,
           "return_pct": 0.1677893
@@ -29,66 +29,66 @@
           "code": "TSLA",
           "name": "特斯拉",
           "market": "US",
-          "weight_pct": 20.3352245,
+          "weight_pct": 20.2883098,
           "cost_price": 415.038476523,
-          "current_price": 422.78,
-          "return_pct": 1.8652544
+          "current_price": 421.39,
+          "return_pct": 1.5303457
         },
         {
           "code": "HOOD",
           "name": "Robinhood",
           "market": "US",
-          "weight_pct": 15.0055632,
+          "weight_pct": 15.0263439,
           "cost_price": 75.100620817,
-          "current_price": 74.9,
-          "return_pct": -0.267136
+          "current_price": 74.93,
+          "return_pct": -0.2271896
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 14.966405899999998,
+          "weight_pct": 15.005006900000001,
           "cost_price": 78.845,
-          "current_price": 78.435,
-          "return_pct": -0.5200076
+          "current_price": 78.56,
+          "return_pct": -0.36146870000000003
         },
         {
           "code": "XBI",
           "name": "標普生物科技ETF-SPDR",
           "market": "US",
-          "weight_pct": 9.981394400000001,
+          "weight_pct": 9.972265,
           "cost_price": 161.269978081,
-          "current_price": 160.805,
-          "return_pct": -0.2883228
+          "current_price": 160.5,
+          "return_pct": -0.4774466
         },
         {
           "code": "GGLL",
           "name": "2倍做多GOOGL-Direxion",
           "market": "US",
-          "weight_pct": 6.0588368,
+          "weight_pct": 6.0223870999999995,
           "cost_price": 70.760743754,
-          "current_price": 71.5,
-          "return_pct": 1.0447265000000001
+          "current_price": 71.0,
+          "return_pct": 0.33812
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5980774
+          "weight_pct": 99.5976818
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 64.2572897
+          "weight_pct": 64.2830281
         },
         {
           "name": "汽車",
-          "weight_pct": 20.3352245
+          "weight_pct": 20.2883098
         },
         {
           "name": "非銀金融",
-          "weight_pct": 15.0055632
+          "weight_pct": 15.0263439
         }
       ]
     },
@@ -98,50 +98,50 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-02T02:40:43+08:00",
-      "invested_pct": 99.3752398,
-      "cash_pct": 0.6247601999999972,
-      "weighted_return_pct": 22.322084988079407,
+      "updated_at": "2026-12-02T03:40:47+08:00",
+      "invested_pct": 99.3766748,
+      "cash_pct": 0.6233251999999965,
+      "weighted_return_pct": 22.744096416758858,
       "position_count": 3,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 60.424037,
+          "weight_pct": 60.615167,
           "cost_price": 14.729014752,
-          "current_price": 20.1,
-          "return_pct": 36.4653396
+          "current_price": 20.21,
+          "return_pct": 37.212164800000004
         },
         {
           "code": "GGLL",
           "name": "2倍做多GOOGL-Direxion",
           "market": "US",
-          "weight_pct": 20.1707775,
+          "weight_pct": 19.9837165,
           "cost_price": 70.762778021,
-          "current_price": 71.5,
-          "return_pct": 1.0418217
+          "current_price": 71.0,
+          "return_pct": 0.3352355
         },
         {
           "code": "USO",
           "name": "美國原油ETF",
           "market": "US",
-          "weight_pct": 18.7804253,
+          "weight_pct": 18.7777913,
           "cost_price": 143.88,
-          "current_price": 143.41,
-          "return_pct": -0.3266611
+          "current_price": 143.72,
+          "return_pct": -0.1112038
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.3752398
+          "weight_pct": 99.3766748
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.3752398
+          "weight_pct": 99.3766748
         }
       ]
     }
