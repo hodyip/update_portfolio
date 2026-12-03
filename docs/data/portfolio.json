@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T00:40:49+08:00",
-  "generated_at_utc": "2026-12-03T16:40:49+00:00",
+  "generated_at": "2026-12-04T01:40:48+08:00",
+  "generated_at_utc": "2026-12-03T17:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,17 +10,17 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-04T00:40:47+08:00",
-      "invested_pct": 99.0307888,
-      "cash_pct": 0.9692112000000037,
-      "weighted_return_pct": 0.5827455713535161,
+      "updated_at": "2026-12-04T01:40:47+08:00",
+      "invested_pct": 99.0269708,
+      "cash_pct": 0.9730291999999992,
+      "weighted_return_pct": 0.2020087158766425,
       "position_count": 6,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 33.4861603,
+          "weight_pct": 33.6180751,
           "cost_price": 100.246797374,
           "current_price": 100.435,
           "return_pct": 0.1877393
@@ -29,62 +29,62 @@
           "code": "XBI",
           "name": "標普生物科技ETF-SPDR",
           "market": "US",
-          "weight_pct": 21.0582734,
+          "weight_pct": 21.1869122,
           "cost_price": 162.727154267,
-          "current_price": 164.29,
-          "return_pct": 0.9604087000000001
+          "current_price": 164.645,
+          "return_pct": 1.1785653
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 15.6752212,
+          "weight_pct": 15.721554800000002,
           "cost_price": 78.84019292,
-          "current_price": 81.66,
-          "return_pct": 3.5766111000000005
+          "current_price": 81.58,
+          "return_pct": 3.47514
         },
         {
           "code": "TEM",
           "name": "Tempus AI",
           "market": "US",
-          "weight_pct": 12.9425378,
+          "weight_pct": 12.6679431,
           "cost_price": 65.995179017,
-          "current_price": 65.65,
-          "return_pct": -0.5230367
+          "current_price": 64.005,
+          "return_pct": -3.0156430000000003
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 9.8972224,
+          "weight_pct": 9.8492743,
           "cost_price": 368.705379715,
-          "current_price": 364.02,
-          "return_pct": -1.2707652
+          "current_price": 360.835,
+          "return_pct": -2.1345986
         },
         {
           "code": "KYMR",
           "name": "Kymera Therapeutics",
           "market": "US",
-          "weight_pct": 5.9713737,
+          "weight_pct": 5.9832113,
           "cost_price": 181.22500975,
-          "current_price": 179.55,
-          "return_pct": -0.9242706999999999
+          "current_price": 179.2,
+          "return_pct": -1.1174008
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.0307888
+          "weight_pct": 99.0269708
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 70.2196549
+          "weight_pct": 70.5265421
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 28.8111339
+          "weight_pct": 28.5004287
         }
       ]
     },
@@ -94,67 +94,67 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-04T00:40:49+08:00",
-      "invested_pct": 99.0887945,
-      "cash_pct": 0.9112054999999941,
-      "weighted_return_pct": -0.3741365508472612,
+      "updated_at": "2026-12-04T01:40:48+08:00",
+      "invested_pct": 99.08486290000002,
+      "cash_pct": 0.9151370999999813,
+      "weighted_return_pct": -0.7861866588974734,
       "position_count": 4,
       "positions": [
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 30.4107318,
+          "weight_pct": 30.667699999999996,
           "cost_price": 56.509934893,
-          "current_price": 57.075,
-          "return_pct": 0.9999394
+          "current_price": 57.31,
+          "return_pct": 1.4157955
         },
         {
           "code": "TEM",
           "name": "Tempus AI",
           "market": "US",
-          "weight_pct": 29.9838493,
+          "weight_pct": 29.3586719,
           "cost_price": 65.970318389,
-          "current_price": 65.65,
-          "return_pct": -0.48554929999999996
+          "current_price": 64.005,
+          "return_pct": -2.9790949
         },
         {
           "code": "TSLA",
           "name": "特斯拉",
           "market": "US",
-          "weight_pct": 20.0751809,
+          "weight_pct": 20.2648845,
           "cost_price": 425.436519131,
-          "current_price": 425.4,
-          "return_pct": -0.0085839
+          "current_price": 427.575,
+          "return_pct": 0.5026557
         },
         {
           "code": "SMMT",
           "name": "Summit Therapeutics",
           "market": "US",
-          "weight_pct": 18.6190325,
+          "weight_pct": 18.793606500000003,
           "cost_price": 28.59,
-          "current_price": 27.78,
-          "return_pct": -2.8331584
+          "current_price": 27.92,
+          "return_pct": -2.3434767
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.0887945
+          "weight_pct": 99.0848629
         }
       ],
       "by_industry": [
         {
           "name": "醫藥生物",
-          "weight_pct": 48.6028818
+          "weight_pct": 48.1522784
         },
         {
           "name": "其他",
-          "weight_pct": 30.4107318
+          "weight_pct": 30.667699999999996
         },
         {
           "name": "汽車",
-          "weight_pct": 20.0751809
+          "weight_pct": 20.2648845
         }
       ]
     }
