@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:40:53+08:00",
-  "generated_at_utc": "2026-12-04T13:40:53+00:00",
+  "generated_at": "2026-12-04T22:40:49+08:00",
+  "generated_at_utc": "2026-12-04T14:40:49+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,90 +10,81 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-04T21:40:53+08:00",
-      "invested_pct": 99.78142309999998,
-      "cash_pct": 0.2185769000000164,
-      "weighted_return_pct": -0.23731246182314386,
-      "position_count": 7,
+      "updated_at": "2026-12-04T22:40:48+08:00",
+      "invested_pct": 86.836983,
+      "cash_pct": 13.163016999999996,
+      "weighted_return_pct": 1.2405003900208817,
+      "position_count": 6,
       "positions": [
-        {
-          "code": "SGOV",
-          "name": "0-3月美國國債ETF-iShares",
-          "market": "US",
-          "weight_pct": 33.6636765,
-          "cost_price": 100.246797374,
-          "current_price": 100.44,
-          "return_pct": 0.192727
-        },
         {
           "code": "XBI",
           "name": "標普生物科技ETF-SPDR",
           "market": "US",
-          "weight_pct": 21.211373899999998,
-          "cost_price": 162.727154267,
-          "current_price": 164.62,
-          "return_pct": 1.1632021
+          "weight_pct": 21.3639385,
+          "cost_price": 162.730084769,
+          "current_price": 166.01,
+          "return_pct": 2.0155555
         },
         {
-          "code": "TEM",
-          "name": "Tempus AI",
+          "code": "SGOV",
+          "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 12.7053039,
-          "cost_price": 65.995179017,
-          "current_price": 64.11,
-          "return_pct": -2.8565405
-        },
-        {
-          "code": "GDXU",
-          "name": "三倍做多黃金礦業ETN-MicroSectors",
-          "market": "US",
-          "weight_pct": 11.4,
-          "cost_price": 0.0,
-          "current_price": 64.38,
-          "return_pct": 0.0
-        },
-        {
-          "code": "CRL",
-          "name": "查爾斯河實驗室",
-          "market": "US",
-          "weight_pct": 9.8267492,
-          "cost_price": 368.705379715,
-          "current_price": 359.54,
-          "return_pct": -2.4858275
-        },
-        {
-          "code": "KYMR",
-          "name": "Kymera Therapeutics",
-          "market": "US",
-          "weight_pct": 5.9749816,
-          "cost_price": 181.22500975,
-          "current_price": 178.72,
-          "return_pct": -1.3822649
+          "weight_pct": 20.0878174,
+          "cost_price": 100.096661514,
+          "current_price": 100.46,
+          "return_pct": 0.3629876
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 4.999338,
-          "cost_price": 78.84019292,
-          "current_price": 81.07,
-          "return_pct": 2.8282618
+          "weight_pct": 18.0619329,
+          "cost_price": 79.713329444,
+          "current_price": 82.45,
+          "return_pct": 3.4331404
+        },
+        {
+          "code": "GDXU",
+          "name": "三倍做多黃金礦業ETN-MicroSectors",
+          "market": "US",
+          "weight_pct": 11.6304432,
+          "cost_price": 65.736788217,
+          "current_price": 67.43,
+          "return_pct": 2.5757446
+        },
+        {
+          "code": "CRL",
+          "name": "查爾斯河實驗室",
+          "market": "US",
+          "weight_pct": 9.710833300000001,
+          "cost_price": 368.74601937,
+          "current_price": 358.165,
+          "return_pct": -2.86946
+        },
+        {
+          "code": "KYMR",
+          "name": "Kymera Therapeutics",
+          "market": "US",
+          "weight_pct": 5.9820177,
+          "cost_price": 181.224412783,
+          "current_price": 179.185,
+          "return_pct": -1.1253521
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.7814231
+          "weight_pct": 86.836983
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 71.27438839999999
+          "weight_pct": 71.144132
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 28.5070347
+          "weight_pct": 15.692851
         }
       ]
     },
@@ -103,59 +94,59 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-04T21:40:53+08:00",
-      "invested_pct": 99.77999999999999,
-      "cash_pct": 0.22000000000001307,
-      "weighted_return_pct": 0.08402422904389657,
+      "updated_at": "2026-12-04T22:40:49+08:00",
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "weighted_return_pct": 4.193858768766668,
       "position_count": 4,
       "positions": [
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 35.0,
-          "cost_price": 0.0,
-          "current_price": 64.38,
-          "return_pct": 0.0
-        },
-        {
-          "code": "BUG",
-          "name": "網絡安全ETF-Global X",
-          "market": "US",
-          "weight_pct": 30.64,
-          "cost_price": 56.510515607,
-          "current_price": 56.73,
-          "return_pct": 0.3883957
-        },
-        {
-          "code": "SMST",
-          "name": "2倍做空MSTR ETF-Defiance",
-          "market": "US",
-          "weight_pct": 19.15,
-          "cost_price": 40.439633161,
-          "current_price": 40.58,
-          "return_pct": 0.34710219999999997
+          "weight_pct": 45.212401899999996,
+          "cost_price": 65.977645473,
+          "current_price": 67.43,
+          "return_pct": 2.2012826999999997
         },
         {
           "code": "NVDS",
           "name": "1.5倍做空NVDA ETF-Tradr",
           "market": "US",
-          "weight_pct": 14.99,
-          "cost_price": 24.0701,
-          "current_price": 23.9069,
-          "return_pct": -0.6780196
+          "weight_pct": 24.9375295,
+          "cost_price": 24.999849854,
+          "current_price": 26.64,
+          "return_pct": 6.560639999999999
+        },
+        {
+          "code": "BUG",
+          "name": "網絡安全ETF-Global X",
+          "market": "US",
+          "weight_pct": 19.8975659,
+          "cost_price": 56.022942323,
+          "current_price": 57.475,
+          "return_pct": 2.5918983
+        },
+        {
+          "code": "SMST",
+          "name": "2倍做空MSTR ETF-Defiance",
+          "market": "US",
+          "weight_pct": 9.9525027,
+          "cost_price": 38.500461356,
+          "current_price": 42.55,
+          "return_pct": 10.5181562
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.78
+          "weight_pct": 100.0
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.78
+          "weight_pct": 100.0
         }
       ]
     }
