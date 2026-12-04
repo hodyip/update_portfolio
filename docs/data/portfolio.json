@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T01:40:46+08:00",
-  "generated_at_utc": "2026-12-04T17:40:46+00:00",
+  "generated_at": "2026-12-05T02:40:53+08:00",
+  "generated_at_utc": "2026-12-04T18:40:53+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,72 +10,72 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-05T01:40:45+08:00",
-      "invested_pct": 83.1194093,
-      "cash_pct": 16.8805907,
-      "weighted_return_pct": 0.9570795751412285,
+      "updated_at": "2026-12-05T02:40:53+08:00",
+      "invested_pct": 83.1399133,
+      "cash_pct": 16.860086699999997,
+      "weighted_return_pct": 1.0892385224543923,
       "position_count": 5,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 25.266511200000004,
+          "weight_pct": 25.2753567,
           "cost_price": 80.373243543,
-          "current_price": 82.98,
-          "return_pct": 3.2433137
+          "current_price": 83.11,
+          "return_pct": 3.4050591
         },
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.1625209,
+          "weight_pct": 20.1373089,
           "cost_price": 100.096281591,
-          "current_price": 100.47,
-          "return_pct": 0.3733589
+          "current_price": 100.4664,
+          "return_pct": 0.3697624
         },
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 19.7771627,
+          "weight_pct": 19.799272300000002,
           "cost_price": 67.433284301,
-          "current_price": 68.51,
-          "return_pct": 1.5967124999999998
+          "current_price": 68.67,
+          "return_pct": 1.8339841
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 12.913446200000001,
+          "weight_pct": 12.821681100000001,
           "cost_price": 28.870117392,
-          "current_price": 28.82,
-          "return_pct": -0.1735961
+          "current_price": 28.65,
+          "return_pct": -0.7624402
         },
         {
           "code": "SNDK",
           "name": "閃迪",
           "market": "US",
-          "weight_pct": 4.9997683,
+          "weight_pct": 5.1062943,
           "cost_price": 110.214416885,
-          "current_price": 101.56,
-          "return_pct": -7.8523456000000005
+          "current_price": 103.85,
+          "return_pct": -5.7745774999999995
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 83.1194093
+          "weight_pct": 83.1399133
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 78.119641
+          "weight_pct": 78.033619
         },
         {
           "name": "計算機",
-          "weight_pct": 4.9997683
+          "weight_pct": 5.1062943
         }
       ]
     },
@@ -85,41 +85,50 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-05T01:40:46+08:00",
-      "invested_pct": 64.7582606,
-      "cash_pct": 35.2417394,
-      "weighted_return_pct": 5.12891099340228,
-      "position_count": 2,
+      "updated_at": "2026-12-05T02:40:53+08:00",
+      "invested_pct": 99.8092451,
+      "cash_pct": 0.19075490000000173,
+      "weighted_return_pct": 3.514563701685238,
+      "position_count": 3,
       "positions": [
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 49.4715585,
-          "cost_price": 67.617260576,
-          "current_price": 68.51,
-          "return_pct": 1.3202833
+          "weight_pct": 49.5484943,
+          "cost_price": 67.618047068,
+          "current_price": 68.67,
+          "return_pct": 1.5557280999999998
+        },
+        {
+          "code": "FNGD",
+          "name": "MicroSectors FANG+ Index -3X Inverse Leveraged ETN",
+          "market": "US",
+          "weight_pct": 34.9056476,
+          "cost_price": 34.075,
+          "current_price": 34.01,
+          "return_pct": -0.1907557
         },
         {
           "code": "SMST",
           "name": "2倍做空MSTR ETF-Defiance",
           "market": "US",
-          "weight_pct": 15.2867021,
-          "cost_price": 40.551762394,
-          "current_price": 47.6299,
-          "return_pct": 17.4545746
+          "weight_pct": 15.3551032,
+          "cost_price": 40.546784748,
+          "current_price": 47.95,
+          "return_pct": 18.2584521
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 64.7582606
+          "weight_pct": 99.8092451
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 64.7582606
+          "weight_pct": 99.8092451
         }
       ]
     }
