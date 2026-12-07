@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T22:40:45+08:00",
-  "generated_at_utc": "2026-12-07T14:40:45+00:00",
+  "generated_at": "2026-12-07T23:40:47+08:00",
+  "generated_at_utc": "2026-12-07T15:40:47+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,59 +10,68 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T22:40:45+08:00",
-      "invested_pct": 78.2573235,
-      "cash_pct": 21.7426765,
-      "weighted_return_pct": 0.08912370890278769,
-      "position_count": 4,
+      "updated_at": "2026-12-07T23:40:46+08:00",
+      "invested_pct": 99.5238532,
+      "cash_pct": 0.4761467999999951,
+      "weighted_return_pct": -0.06122014509918338,
+      "position_count": 5,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 25.3559384,
-          "cost_price": 80.373243543,
-          "current_price": 81.95,
-          "return_pct": 1.9617927
+          "weight_pct": 25.347971,
+          "cost_price": 80.373100131,
+          "current_price": 81.82,
+          "return_pct": 1.800229
+        },
+        {
+          "code": "TLT",
+          "name": "20+年以上美國國債ETF-iShares",
+          "market": "US",
+          "weight_pct": 21.2914915,
+          "cost_price": 80.41,
+          "current_price": 80.37,
+          "return_pct": -0.0497451
         },
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.489765900000002,
-          "cost_price": 100.096281591,
-          "current_price": 100.4777,
-          "return_pct": 0.3810515
+          "weight_pct": 20.522560600000002,
+          "cost_price": 100.096399951,
+          "current_price": 100.4743,
+          "return_pct": 0.3775361
         },
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 19.430734899999997,
-          "cost_price": 67.433284301,
-          "current_price": 66.24,
-          "return_pct": -1.7695776
+          "weight_pct": 19.3551103,
+          "cost_price": 67.431825258,
+          "current_price": 65.94581,
+          "return_pct": -2.2037298
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 12.980884300000001,
-          "cost_price": 28.870117392,
-          "current_price": 28.51,
-          "return_pct": -1.2473707
+          "weight_pct": 13.006719799999999,
+          "cost_price": 28.870022541,
+          "current_price": 28.5202,
+          "return_pct": -1.2117155
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 78.2573235
+          "weight_pct": 99.5238532
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 78.2573235
+          "weight_pct": 99.5238532
         }
       ]
     },
@@ -72,32 +81,41 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T22:40:45+08:00",
-      "invested_pct": 49.5320683,
-      "cash_pct": 50.4679317,
-      "weighted_return_pct": -2.0936824,
-      "position_count": 1,
+      "updated_at": "2026-12-07T23:40:47+08:00",
+      "invested_pct": 99.4597128,
+      "cash_pct": 0.5402871999999945,
+      "weighted_return_pct": -0.35164023239623765,
+      "position_count": 2,
       "positions": [
         {
-          "code": "IONQ",
-          "name": "IonQ Inc",
+          "code": "GDX",
+          "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 49.5320683,
-          "cost_price": 32.285965564,
-          "current_price": 31.61,
-          "return_pct": -2.0936824
+          "weight_pct": 50.443675,
+          "cost_price": 82.369734805,
+          "current_price": 81.815,
+          "return_pct": -0.6734692
+        },
+        {
+          "code": "TZA",
+          "name": "3倍做空小盤股ETF-Direxion",
+          "market": "US",
+          "weight_pct": 49.0160378,
+          "cost_price": 48.4399,
+          "current_price": 48.43,
+          "return_pct": -0.0204377
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 49.5320683
+          "weight_pct": 99.4597128
         }
       ],
       "by_industry": [
         {
-          "name": "計算機",
-          "weight_pct": 49.5320683
+          "name": "其他",
+          "weight_pct": 99.4597128
         }
       ]
     }
