@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:40:42+08:00",
-  "generated_at_utc": "2026-12-07T18:40:42+00:00",
+  "generated_at": "2026-12-08T03:40:44+08:00",
+  "generated_at_utc": "2026-12-07T19:40:44+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,59 +10,59 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-08T02:40:42+08:00",
-      "invested_pct": 84.45079799999999,
-      "cash_pct": 15.549202000000008,
-      "weighted_return_pct": 0.6809584187675852,
+      "updated_at": "2026-12-08T03:40:44+08:00",
+      "invested_pct": 84.48101729999999,
+      "cash_pct": 15.51898270000001,
+      "weighted_return_pct": 0.9137307004474524,
       "position_count": 4,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 33.9447107,
+          "weight_pct": 33.8792124,
           "cost_price": 100.245813317,
-          "current_price": 100.475,
-          "return_pct": 0.2286247
+          "current_price": 100.4764,
+          "return_pct": 0.2300213
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 21.3836339,
+          "weight_pct": 21.3539845,
           "cost_price": 80.409987967,
-          "current_price": 80.465,
-          "return_pct": 0.0684144
+          "current_price": 80.5099,
+          "return_pct": 0.12425330000000001
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 19.086251,
+          "weight_pct": 19.2539522,
           "cost_price": 48.849185136,
-          "current_price": 49.1961,
-          "return_pct": 0.7101753
+          "current_price": 49.725,
+          "return_pct": 1.7928955
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 10.036202399999999,
+          "weight_pct": 9.9938682,
           "cost_price": 78.881382736,
-          "current_price": 81.611,
-          "return_pct": 3.4604074999999996
+          "current_price": 81.425,
+          "return_pct": 3.2246103999999995
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 84.450798
+          "weight_pct": 84.4810173
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 84.450798
+          "weight_pct": 84.4810173
         }
       ]
     },
@@ -72,41 +72,41 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-08T02:40:42+08:00",
-      "invested_pct": 99.5169708,
-      "cash_pct": 0.48302920000000427,
-      "weighted_return_pct": 0.20843988517636258,
+      "updated_at": "2026-12-08T03:40:44+08:00",
+      "invested_pct": 99.51951679999999,
+      "cash_pct": 0.480483200000009,
+      "weighted_return_pct": 0.7596328069936558,
       "position_count": 2,
       "positions": [
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 49.7779797,
+          "weight_pct": 50.0479435,
           "cost_price": 48.439619315,
-          "current_price": 49.1961,
-          "return_pct": 1.5616982
+          "current_price": 49.725,
+          "return_pct": 2.6535731
         },
         {
           "code": "ZSL",
           "name": "2倍做空白银ETF-Proshares",
           "market": "US",
-          "weight_pct": 49.7389911,
+          "weight_pct": 49.471573299999996,
           "cost_price": 45.38,
-          "current_price": 44.86,
-          "return_pct": -1.1458792
+          "current_price": 44.855238,
+          "return_pct": -1.1563729
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.51697080000001
+          "weight_pct": 99.51951679999999
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.51697080000001
+          "weight_pct": 99.51951679999999
         }
       ]
     }
