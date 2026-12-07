@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:40:47+08:00",
-  "generated_at_utc": "2026-12-07T15:40:47+00:00",
+  "generated_at": "2026-12-08T00:40:48+08:00",
+  "generated_at_utc": "2026-12-07T16:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,68 +10,59 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T23:40:46+08:00",
-      "invested_pct": 99.5238532,
-      "cash_pct": 0.4761467999999951,
-      "weighted_return_pct": -0.06122014509918338,
-      "position_count": 5,
+      "updated_at": "2026-12-08T00:40:48+08:00",
+      "invested_pct": 99.7307273,
+      "cash_pct": 0.2692727000000019,
+      "weighted_return_pct": 0.6805734193359773,
+      "position_count": 4,
       "positions": [
+        {
+          "code": "SGOV",
+          "name": "0-3月美國國債ETF-iShares",
+          "market": "US",
+          "weight_pct": 33.9084104,
+          "cost_price": 100.245820706,
+          "current_price": 100.475,
+          "return_pct": 0.2286173
+        },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 25.347971,
-          "cost_price": 80.373100131,
-          "current_price": 81.82,
-          "return_pct": 1.800229
+          "weight_pct": 25.292537399999997,
+          "cost_price": 80.373209635,
+          "current_price": 81.47,
+          "return_pct": 1.3646217999999999
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 21.2914915,
-          "cost_price": 80.41,
-          "current_price": 80.37,
-          "return_pct": -0.0497451
+          "weight_pct": 21.4086568,
+          "cost_price": 80.409991628,
+          "current_price": 80.645,
+          "return_pct": 0.29226260000000004
         },
         {
-          "code": "SGOV",
-          "name": "0-3月美國國債ETF-iShares",
+          "code": "TZA",
+          "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 20.522560600000002,
-          "cost_price": 100.096399951,
-          "current_price": 100.4743,
-          "return_pct": 0.3775361
-        },
-        {
-          "code": "GDXU",
-          "name": "三倍做多黃金礦業ETN-MicroSectors",
-          "market": "US",
-          "weight_pct": 19.3551103,
-          "cost_price": 67.431825258,
-          "current_price": 65.94581,
-          "return_pct": -2.2037298
-        },
-        {
-          "code": "TMF",
-          "name": "3倍做多20年期以上國債ETF-Direxion",
-          "market": "US",
-          "weight_pct": 13.006719799999999,
-          "cost_price": 28.870022541,
-          "current_price": 28.5202,
-          "return_pct": -1.2117155
+          "weight_pct": 19.1211227,
+          "cost_price": 48.849152732,
+          "current_price": 49.3435,
+          "return_pct": 1.0119874
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5238532
+          "weight_pct": 99.7307273
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.5238532
+          "weight_pct": 99.7307273
         }
       ]
     },
@@ -81,41 +72,41 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T23:40:47+08:00",
-      "invested_pct": 99.4597128,
-      "cash_pct": 0.5402871999999945,
-      "weighted_return_pct": -0.35164023239623765,
+      "updated_at": "2026-12-08T00:40:48+08:00",
+      "invested_pct": 99.4635316,
+      "cash_pct": 0.536468400000004,
+      "weighted_return_pct": 0.3822591318422318,
       "position_count": 2,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 50.443675,
+          "weight_pct": 49.875924999999995,
           "cost_price": 82.369734805,
-          "current_price": 81.815,
-          "return_pct": -0.6734692
+          "current_price": 81.47,
+          "return_pct": -1.0923124
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 49.0160378,
+          "weight_pct": 49.5876066,
           "cost_price": 48.4399,
-          "current_price": 48.43,
-          "return_pct": -0.0204377
+          "current_price": 49.3435,
+          "return_pct": 1.8654042999999998
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.4597128
+          "weight_pct": 99.4635316
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.4597128
+          "weight_pct": 99.4635316
         }
       ]
     }
