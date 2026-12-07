@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:40:57+08:00",
-  "generated_at_utc": "2026-12-07T13:40:57+00:00",
+  "generated_at": "2026-12-07T22:40:45+08:00",
+  "generated_at_utc": "2026-12-07T14:40:45+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,59 +10,59 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T21:40:57+08:00",
-      "invested_pct": 78.0501025,
-      "cash_pct": 21.949897500000006,
-      "weighted_return_pct": 1.3182007120143509,
+      "updated_at": "2026-12-07T22:40:45+08:00",
+      "invested_pct": 78.2573235,
+      "cash_pct": 21.7426765,
+      "weighted_return_pct": 0.08912370890278769,
       "position_count": 4,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 25.2583753,
+          "weight_pct": 25.3559384,
           "cost_price": 80.373243543,
-          "current_price": 82.86,
-          "return_pct": 3.0940103
+          "current_price": 81.95,
+          "return_pct": 1.9617927
         },
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.185219,
+          "weight_pct": 20.489765900000002,
           "cost_price": 100.096281591,
-          "current_price": 100.47,
-          "return_pct": 0.3733589
+          "current_price": 100.4777,
+          "return_pct": 0.3810515
         },
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 19.7502969,
+          "weight_pct": 19.430734899999997,
           "cost_price": 67.433284301,
-          "current_price": 68.34,
-          "return_pct": 1.3446115
+          "current_price": 66.24,
+          "return_pct": -1.7695776
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 12.8562113,
+          "weight_pct": 12.980884300000001,
           "cost_price": 28.870117392,
-          "current_price": 28.66,
-          "return_pct": -0.7278023
+          "current_price": 28.51,
+          "return_pct": -1.2473707
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 78.0501025
+          "weight_pct": 78.2573235
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 78.0501025
+          "weight_pct": 78.2573235
         }
       ]
     },
@@ -72,45 +72,32 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-07T21:40:57+08:00",
-      "invested_pct": 99.3,
-      "cash_pct": 0.7000000000000028,
-      "weighted_return_pct": 0.5300830826787511,
-      "position_count": 2,
+      "updated_at": "2026-12-07T22:40:45+08:00",
+      "invested_pct": 49.5320683,
+      "cash_pct": 50.4679317,
+      "weighted_return_pct": -2.0936824,
+      "position_count": 1,
       "positions": [
         {
           "code": "IONQ",
           "name": "IonQ Inc",
           "market": "US",
-          "weight_pct": 50.0,
-          "cost_price": 0.0,
-          "current_price": 30.99,
-          "return_pct": 0.0
-        },
-        {
-          "code": "GDXU",
-          "name": "三倍做多黃金礦業ETN-MicroSectors",
-          "market": "US",
-          "weight_pct": 49.3,
-          "cost_price": 67.618047068,
-          "current_price": 68.34,
-          "return_pct": 1.0676926999999998
+          "weight_pct": 49.5320683,
+          "cost_price": 32.285965564,
+          "current_price": 31.61,
+          "return_pct": -2.0936824
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.3
+          "weight_pct": 49.5320683
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 50.0
-        },
-        {
-          "name": "其他",
-          "weight_pct": 49.3
+          "weight_pct": 49.5320683
         }
       ]
     }
