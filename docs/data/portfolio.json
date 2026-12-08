@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T02:40:44+08:00",
-  "generated_at_utc": "2026-12-08T18:40:44+00:00",
+  "generated_at": "2026-12-09T03:40:47+08:00",
+  "generated_at_utc": "2026-12-08T19:40:47+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,72 +10,72 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-09T02:40:43+08:00",
-      "invested_pct": 99.9146049,
-      "cash_pct": 0.0853950999999995,
-      "weighted_return_pct": 0.6301336241083904,
+      "updated_at": "2026-12-09T03:40:47+08:00",
+      "invested_pct": 99.91438959999999,
+      "cash_pct": 0.0856104000000073,
+      "weighted_return_pct": 0.37709763832916066,
       "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 33.9319873,
+          "weight_pct": 34.0151538,
           "cost_price": 100.245804006,
-          "current_price": 100.4873,
-          "return_pct": 0.2409038
+          "current_price": 100.4801,
+          "return_pct": 0.23372150000000003
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 21.48463,
+          "weight_pct": 21.4895916,
           "cost_price": 80.410020394,
-          "current_price": 80.8799,
-          "return_pct": 0.5843545
+          "current_price": 80.695,
+          "return_pct": 0.3544081
         },
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 19.6612544,
+          "weight_pct": 19.5810018,
           "cost_price": 58.505274066,
-          "current_price": 58.44,
-          "return_pct": -0.11156950000000002
+          "current_price": 58.055,
+          "return_pct": -0.7696299
         },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 14.6951131,
+          "weight_pct": 14.6968512,
           "cost_price": 89.386748615,
-          "current_price": 89.64,
-          "return_pct": 0.28332090000000004
+          "current_price": 89.425,
+          "return_pct": 0.0427931
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.141620099999999,
+          "weight_pct": 10.1317912,
           "cost_price": 48.350650727,
-          "current_price": 50.2701,
-          "return_pct": 3.969852
+          "current_price": 50.095,
+          "return_pct": 3.6077059
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.9146049
+          "weight_pct": 99.91438959999999
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 85.2194918
+          "weight_pct": 85.21753840000001
         },
         {
           "name": "商業貿易",
-          "weight_pct": 14.6951131
+          "weight_pct": 14.6968512
         }
       ]
     },
@@ -85,63 +85,63 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-09T02:40:44+08:00",
-      "invested_pct": 99.94939310000001,
-      "cash_pct": 0.05060689999999113,
-      "weighted_return_pct": 1.8589330148506824,
+      "updated_at": "2026-12-09T03:40:47+08:00",
+      "invested_pct": 99.94897300000001,
+      "cash_pct": 0.05102699999999061,
+      "weighted_return_pct": 1.0360586841585977,
       "position_count": 4,
       "positions": [
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 35.0172826,
+          "weight_pct": 35.087384300000004,
           "cost_price": 57.513201063,
-          "current_price": 58.42,
-          "return_pct": 1.5766795999999998
+          "current_price": 58.055,
+          "return_pct": 0.9420427
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 25.1019877,
+          "weight_pct": 25.222214799999996,
           "cost_price": 47.581273645,
-          "current_price": 50.2701,
-          "return_pct": 5.651018
+          "current_price": 50.095,
+          "return_pct": 5.2830161
         },
         {
           "code": "TSLQ",
           "name": "2倍做空TSLA ETF-Tradr",
           "market": "US",
-          "weight_pct": 25.062214100000002,
+          "weight_pct": 24.8991246,
           "cost_price": 15.539826393,
-          "current_price": 15.66,
-          "return_pct": 0.7733266
+          "current_price": 15.43,
+          "return_pct": -0.7067414
         },
         {
           "code": "ATEN",
           "name": "A10 Networks",
           "market": "US",
-          "weight_pct": 14.7679087,
+          "weight_pct": 14.7402493,
           "cost_price": 40.48,
-          "current_price": 39.64,
-          "return_pct": -2.0750988
+          "current_price": 39.24,
+          "return_pct": -3.0632411
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.9493931
+          "weight_pct": 99.948973
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 85.1814844
+          "weight_pct": 85.2087237
         },
         {
           "name": "計算機",
-          "weight_pct": 14.7679087
+          "weight_pct": 14.7402493
         }
       ]
     }
