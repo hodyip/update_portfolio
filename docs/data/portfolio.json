@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T23:40:53+08:00",
-  "generated_at_utc": "2026-12-09T15:40:53+00:00",
+  "generated_at": "2026-12-10T00:40:56+08:00",
+  "generated_at_utc": "2026-12-09T16:40:56+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,76 +10,76 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-09T23:40:53+08:00",
-      "invested_pct": 99.8664301,
-      "cash_pct": 0.1335698999999977,
-      "weighted_return_pct": -0.7879277097605161,
+      "updated_at": "2026-12-10T00:40:55+08:00",
+      "invested_pct": 99.8665555,
+      "cash_pct": 0.13344449999999597,
+      "weighted_return_pct": -0.7028217064657606,
       "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.3447059,
+          "weight_pct": 34.3090774,
           "cost_price": 100.245817172,
-          "current_price": 100.5,
-          "return_pct": 0.2535595
+          "current_price": 100.4901,
+          "return_pct": 0.2436838
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 21.7332276,
+          "weight_pct": 21.7343054,
           "cost_price": 80.410009667,
-          "current_price": 80.85,
-          "return_pct": 0.5471835
+          "current_price": 80.93,
+          "return_pct": 0.6466736
         },
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 19.1375371,
+          "weight_pct": 19.2896705,
           "cost_price": 58.505045636,
-          "current_price": 56.2,
-          "return_pct": -3.9399090999999995
+          "current_price": 56.7,
+          "return_pct": -3.085282
         },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 14.8642137,
+          "weight_pct": 14.791422500000001,
           "cost_price": 89.386675125,
-          "current_price": 89.605,
-          "return_pct": 0.2442477
+          "current_price": 89.25,
+          "return_pct": -0.15290320000000002
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 9.7867458,
+          "weight_pct": 9.7420797,
           "cost_price": 53.88,
-          "current_price": 52.365,
-          "return_pct": -2.811804
+          "current_price": 52.175,
+          "return_pct": -3.1644395
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.8664301
+          "weight_pct": 99.8665555
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 75.2154706
+          "weight_pct": 75.3330533
         },
         {
           "name": "商業貿易",
-          "weight_pct": 14.8642137
+          "weight_pct": 14.791422500000001
         },
         {
           "name": "計算機",
-          "weight_pct": 9.7867458
+          "weight_pct": 9.7420797
         }
       ]
     },
@@ -89,58 +89,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-09T23:40:53+08:00",
-      "invested_pct": 99.8963602,
-      "cash_pct": 0.10363979999999628,
-      "weighted_return_pct": -1.8080271108230375,
+      "updated_at": "2026-12-10T00:40:56+08:00",
+      "invested_pct": 99.86619060000001,
+      "cash_pct": 0.13380939999998986,
+      "weighted_return_pct": -4.266302743217289,
       "position_count": 3,
       "positions": [
         {
           "code": "IONL",
           "name": "2倍做多IONQ ETF-GraniteShares",
           "market": "US",
-          "weight_pct": 40.4481003,
-          "cost_price": 6.48,
-          "current_price": 6.305,
-          "return_pct": -2.7006173
+          "weight_pct": 39.024988300000004,
+          "cost_price": 6.480534329,
+          "current_price": 5.927,
+          "return_pct": -8.541492100000001
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 34.4681036,
-          "cost_price": 53.105231064,
-          "current_price": 52.365,
-          "return_pct": -1.3938948
+          "weight_pct": 35.4200855,
+          "cost_price": 53.103915163,
+          "current_price": 52.175,
+          "return_pct": -1.7492404
         },
         {
-          "code": "PDD",
-          "name": "拼多多",
+          "code": "SOXL",
+          "name": "三倍做多半導體ETF-Direxion",
           "market": "US",
-          "weight_pct": 24.9801563,
-          "cost_price": 90.449951457,
-          "current_price": 89.605,
-          "return_pct": -0.9341646
+          "weight_pct": 25.4211168,
+          "cost_price": 35.41,
+          "current_price": 34.9814,
+          "return_pct": -1.2103925
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.8963602
+          "weight_pct": 99.86619060000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 40.4481003
+          "weight_pct": 64.4461051
         },
         {
           "name": "計算機",
-          "weight_pct": 34.4681036
-        },
-        {
-          "name": "商業貿易",
-          "weight_pct": 24.9801563
+          "weight_pct": 35.4200855
         }
       ]
     }
