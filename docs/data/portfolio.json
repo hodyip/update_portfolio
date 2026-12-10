@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:40:48+08:00",
-  "generated_at_utc": "2026-12-10T17:40:48+00:00",
+  "generated_at": "2026-12-11T02:40:48+08:00",
+  "generated_at_utc": "2026-12-10T18:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,59 +10,68 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T01:40:48+08:00",
-      "invested_pct": 85.04820350000001,
-      "cash_pct": 14.951796499999986,
-      "weighted_return_pct": 0.2066367447234552,
-      "position_count": 4,
+      "updated_at": "2026-12-11T02:40:48+08:00",
+      "invested_pct": 95.062197,
+      "cash_pct": 4.937803000000002,
+      "weighted_return_pct": 0.46281927191965416,
+      "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.8727554,
-          "cost_price": 100.246097064,
-          "current_price": 100.505,
-          "return_pct": 0.25826730000000003
+          "weight_pct": 34.7854162,
+          "cost_price": 100.246131662,
+          "current_price": 100.5,
+          "return_pct": 0.253245
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.0413015,
-          "cost_price": 81.49000614,
-          "current_price": 81.57,
-          "return_pct": 0.098164
+          "weight_pct": 19.972341399999998,
+          "cost_price": 81.490007212,
+          "current_price": 81.51,
+          "return_pct": 0.024533999999999997
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 15.1126717,
-          "cost_price": 52.050092176,
-          "current_price": 52.27,
-          "return_pct": 0.4224927
+          "weight_pct": 15.3053806,
+          "cost_price": 52.049934529,
+          "current_price": 53.09,
+          "return_pct": 1.9982071000000001
         },
         {
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 15.021474900000001,
-          "cost_price": 42.168957017,
-          "current_price": 42.175,
-          "return_pct": 0.0143304
+          "weight_pct": 15.024605799999998,
+          "cost_price": 42.168948528,
+          "current_price": 42.29,
+          "return_pct": 0.28706309999999996
+        },
+        {
+          "code": "FAZ",
+          "name": "3倍做空金融指數ETF-Direxion",
+          "market": "US",
+          "weight_pct": 9.974453,
+          "cost_price": 36.098,
+          "current_price": 36.0908,
+          "return_pct": -0.0199457
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 85.0482035
+          "weight_pct": 95.062197
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 85.0482035
+          "weight_pct": 95.062197
         }
       ]
     },
@@ -72,50 +81,50 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T01:40:48+08:00",
-      "invested_pct": 99.29431789999998,
-      "cash_pct": 0.7056821000000184,
-      "weighted_return_pct": -0.12142198228602288,
+      "updated_at": "2026-12-11T02:40:48+08:00",
+      "invested_pct": 99.3007125,
+      "cash_pct": 0.699287499999997,
+      "weighted_return_pct": 0.79993001342272,
       "position_count": 3,
       "positions": [
         {
           "code": "ZSL",
           "name": "2倍做空白银ETF-Proshares",
           "market": "US",
-          "weight_pct": 40.1057978,
+          "weight_pct": 40.1308189,
           "cost_price": 46.229894618,
-          "current_price": 46.04,
-          "return_pct": -0.4107615
+          "current_price": 46.49,
+          "return_pct": 0.5626346
         },
         {
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 30.225112399999997,
+          "weight_pct": 30.0186884,
           "cost_price": 42.094811468,
-          "current_price": 42.175,
-          "return_pct": 0.190495
+          "current_price": 42.27,
+          "return_pct": 0.4161761
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 28.963407699999998,
+          "weight_pct": 29.151205200000003,
           "cost_price": 52.2942,
-          "current_price": 52.27,
-          "return_pct": -0.0462766
+          "current_price": 53.09,
+          "return_pct": 1.5217748999999998
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.2943179
+          "weight_pct": 99.3007125
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.2943179
+          "weight_pct": 99.3007125
         }
       ]
     }
