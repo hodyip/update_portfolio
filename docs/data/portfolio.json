@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:40:48+08:00",
-  "generated_at_utc": "2026-12-10T15:40:48+00:00",
+  "generated_at": "2026-12-11T00:40:55+08:00",
+  "generated_at_utc": "2026-12-10T16:40:55+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,80 +10,72 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-10T23:40:48+08:00",
-      "invested_pct": 99.17593539999999,
-      "cash_pct": 0.824064600000014,
-      "weighted_return_pct": -0.4634768334402346,
+      "updated_at": "2026-12-11T00:40:55+08:00",
+      "invested_pct": 99.97068300000001,
+      "cash_pct": 0.029316999999991822,
+      "weighted_return_pct": 0.007000305760470004,
       "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.7687364,
-          "cost_price": 100.246066847,
-          "current_price": 100.51,
-          "return_pct": 0.2632853
+          "weight_pct": 34.8272332,
+          "cost_price": 100.246094337,
+          "current_price": 100.505,
+          "return_pct": 0.2582701
         },
         {
-          "code": "U",
-          "name": "Unity Software",
+          "code": "TLT",
+          "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 19.7294679,
-          "cost_price": 53.992870916,
-          "current_price": 53.835,
-          "return_pct": -0.2923921
-        },
-        {
-          "code": "COHR",
-          "name": "Coherent",
-          "market": "US",
-          "weight_pct": 14.975509800000001,
-          "cost_price": 246.427328699,
-          "current_price": 243.3174,
-          "return_pct": -1.2620064
+          "weight_pct": 20.0161393,
+          "cost_price": 81.49,
+          "current_price": 81.5774,
+          "return_pct": 0.1072524
         },
         {
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 14.899162899999999,
-          "cost_price": 42.169,
-          "current_price": 41.9239,
-          "return_pct": -0.5812327
+          "weight_pct": 15.059943200000001,
+          "cost_price": 42.168969955,
+          "current_price": 42.34,
+          "return_pct": 0.40558269999999996
         },
         {
-          "code": "PDD",
-          "name": "拼多多",
+          "code": "TZA",
+          "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 14.8030584,
-          "cost_price": 89.385876819,
-          "current_price": 88.07,
-          "return_pct": -1.4721306
+          "weight_pct": 15.040384300000001,
+          "cost_price": 52.050083994,
+          "current_price": 52.0901,
+          "return_pct": 0.0768798
+        },
+        {
+          "code": "COHR",
+          "name": "Coherent",
+          "market": "US",
+          "weight_pct": 15.026983,
+          "cost_price": 246.423584072,
+          "current_price": 243.52,
+          "return_pct": -1.1782898
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.1759354
+          "weight_pct": 99.97068300000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 49.6678993
-        },
-        {
-          "name": "計算機",
-          "weight_pct": 19.7294679
+          "weight_pct": 84.9437
         },
         {
           "name": "電子",
-          "weight_pct": 14.975509800000001
-        },
-        {
-          "name": "商業貿易",
-          "weight_pct": 14.8030584
+          "weight_pct": 15.026983
         }
       ]
     },
@@ -93,54 +85,50 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-10T23:40:48+08:00",
-      "invested_pct": 100.0,
-      "cash_pct": 0.0,
-      "weighted_return_pct": -0.3456499490288629,
+      "updated_at": "2026-12-11T00:40:55+08:00",
+      "invested_pct": 99.2920441,
+      "cash_pct": 0.7079559000000017,
+      "weighted_return_pct": -0.4392370894393332,
       "position_count": 3,
       "positions": [
         {
           "code": "ZSL",
           "name": "2倍做空白银ETF-Proshares",
           "market": "US",
-          "weight_pct": 39.7304144,
-          "cost_price": 46.23,
-          "current_price": 45.635,
-          "return_pct": -1.287043
-        },
-        {
-          "code": "U",
-          "name": "Unity Software",
-          "market": "US",
-          "weight_pct": 30.2059597,
-          "cost_price": 53.326739903,
-          "current_price": 53.835,
-          "return_pct": 0.9531055
+          "weight_pct": 39.8941931,
+          "cost_price": 46.229894618,
+          "current_price": 45.65,
+          "return_pct": -1.2543715
         },
         {
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 30.0636259,
-          "cost_price": 42.095,
-          "current_price": 41.9239,
-          "return_pct": -0.4064616
+          "weight_pct": 30.4411283,
+          "cost_price": 42.094811468,
+          "current_price": 42.34,
+          "return_pct": 0.5824673
+        },
+        {
+          "code": "TZA",
+          "name": "3倍做空小盤股ETF-Direxion",
+          "market": "US",
+          "weight_pct": 28.956722699999997,
+          "cost_price": 52.2942,
+          "current_price": 52.0901,
+          "return_pct": -0.3902918
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 100.0
+          "weight_pct": 99.2920441
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 69.7940403
-        },
-        {
-          "name": "計算機",
-          "weight_pct": 30.2059597
+          "weight_pct": 99.2920441
         }
       ]
     }
