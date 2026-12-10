@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:41:01+08:00",
-  "generated_at_utc": "2026-12-10T14:41:01+00:00",
+  "generated_at": "2026-12-10T23:40:48+08:00",
+  "generated_at_utc": "2026-12-10T15:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,76 +10,80 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-10T22:41:01+08:00",
-      "invested_pct": 94.2171008,
-      "cash_pct": 5.782899200000003,
-      "weighted_return_pct": 0.3872558796762294,
+      "updated_at": "2026-12-10T23:40:48+08:00",
+      "invested_pct": 99.17593539999999,
+      "cash_pct": 0.824064600000014,
+      "weighted_return_pct": -0.4634768334402346,
       "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.1885778,
-          "cost_price": 100.245793116,
+          "weight_pct": 34.7687364,
+          "cost_price": 100.246066847,
           "current_price": 100.51,
-          "return_pct": 0.2635591
+          "return_pct": 0.2632853
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 15.6028074,
-          "cost_price": 53.612387889,
-          "current_price": 55.435,
-          "return_pct": 3.39961
+          "weight_pct": 19.7294679,
+          "cost_price": 53.992870916,
+          "current_price": 53.835,
+          "return_pct": -0.2923921
         },
         {
-          "code": "GLD",
-          "name": "黃金ETF-SPDR",
+          "code": "COHR",
+          "name": "Coherent",
           "market": "US",
-          "weight_pct": 14.8734307,
-          "cost_price": 348.28,
-          "current_price": 345.68,
-          "return_pct": -0.7465258
+          "weight_pct": 14.975509800000001,
+          "cost_price": 246.427328699,
+          "current_price": 243.3174,
+          "return_pct": -1.2620064
+        },
+        {
+          "code": "DUST",
+          "name": "2倍做空金礦指數ETF-Direxion",
+          "market": "US",
+          "weight_pct": 14.899162899999999,
+          "cost_price": 42.169,
+          "current_price": 41.9239,
+          "return_pct": -0.5812327
         },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 14.7799813,
-          "cost_price": 89.386687097,
-          "current_price": 89.46,
-          "return_pct": 0.0820177
-        },
-        {
-          "code": "GDX",
-          "name": "黃金礦業ETF-VanEck",
-          "market": "US",
-          "weight_pct": 14.7723036,
-          "cost_price": 81.95978475,
-          "current_price": 81.09,
-          "return_pct": -1.0612336
+          "weight_pct": 14.8030584,
+          "cost_price": 89.385876819,
+          "current_price": 88.07,
+          "return_pct": -1.4721306
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 94.2171008
+          "weight_pct": 99.1759354
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 63.8343121
+          "weight_pct": 49.6678993
         },
         {
           "name": "計算機",
-          "weight_pct": 15.6028074
+          "weight_pct": 19.7294679
+        },
+        {
+          "name": "電子",
+          "weight_pct": 14.975509800000001
         },
         {
           "name": "商業貿易",
-          "weight_pct": 14.7799813
+          "weight_pct": 14.8030584
         }
       ]
     },
@@ -89,41 +93,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-10T22:41:01+08:00",
-      "invested_pct": 46.6558728,
-      "cash_pct": 53.3441272,
-      "weighted_return_pct": 4.340185006332458,
-      "position_count": 2,
+      "updated_at": "2026-12-10T23:40:48+08:00",
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "weighted_return_pct": -0.3456499490288629,
+      "position_count": 3,
       "positions": [
+        {
+          "code": "ZSL",
+          "name": "2倍做空白银ETF-Proshares",
+          "market": "US",
+          "weight_pct": 39.7304144,
+          "cost_price": 46.23,
+          "current_price": 45.635,
+          "return_pct": -1.287043
+        },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 31.101853000000002,
-          "cost_price": 52.843475522,
-          "current_price": 55.44,
-          "return_pct": 4.9136141
+          "weight_pct": 30.2059597,
+          "cost_price": 53.326739903,
+          "current_price": 53.835,
+          "return_pct": 0.9531055
         },
         {
-          "code": "IONQ",
-          "name": "IonQ Inc",
+          "code": "DUST",
+          "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 15.554019799999999,
-          "cost_price": 31.155046472,
-          "current_price": 32.15,
-          "return_pct": 3.1935549
+          "weight_pct": 30.0636259,
+          "cost_price": 42.095,
+          "current_price": 41.9239,
+          "return_pct": -0.4064616
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 46.6558728
+          "weight_pct": 100.0
         }
       ],
       "by_industry": [
         {
+          "name": "其他",
+          "weight_pct": 69.7940403
+        },
+        {
           "name": "計算機",
-          "weight_pct": 46.6558728
+          "weight_pct": 30.2059597
         }
       ]
     }
