@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:40:49+08:00",
-  "generated_at_utc": "2026-12-11T14:40:49+00:00",
+  "generated_at": "2026-12-11T23:40:48+08:00",
+  "generated_at_utc": "2026-12-11T15:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,72 +10,85 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T22:40:49+08:00",
-      "invested_pct": 99.64438779999999,
-      "cash_pct": 0.35561220000001015,
-      "weighted_return_pct": 0.30466679824764836,
-      "position_count": 5,
+      "updated_at": "2026-12-11T23:40:48+08:00",
+      "invested_pct": 99.9914496,
+      "cash_pct": 0.008550400000004288,
+      "weighted_return_pct": 0.21097190844365316,
+      "position_count": 6,
       "positions": [
+        {
+          "code": "TLT",
+          "name": "20+年以上美國國債ETF-iShares",
+          "market": "US",
+          "weight_pct": 24.9323801,
+          "cost_price": 81.593547022,
+          "current_price": 82.0741,
+          "return_pct": 0.5889595
+        },
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.687230299999996,
-          "cost_price": 100.24604666,
-          "current_price": 100.54,
-          "return_pct": 0.2932319
+          "weight_pct": 20.0892856,
+          "cost_price": 100.032183384,
+          "current_price": 100.545,
+          "return_pct": 0.5126516
         },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 20.002841800000002,
-          "cost_price": 90.02,
-          "current_price": 90.24,
-          "return_pct": 0.2443901
+          "weight_pct": 20.0659108,
+          "cost_price": 90.019940019,
+          "current_price": 90.605,
+          "return_pct": 0.6499227
         },
         {
-          "code": "TLT",
-          "name": "20+年以上美國國債ETF-iShares",
+          "code": "COHR",
+          "name": "Coherent",
           "market": "US",
-          "weight_pct": 19.9820998,
-          "cost_price": 81.489990109,
-          "current_price": 81.795,
-          "return_pct": 0.3742912
+          "weight_pct": 14.858864899999999,
+          "cost_price": 252.0025,
+          "current_price": 249.51,
+          "return_pct": -0.9890774999999999
         },
         {
-          "code": "DUST",
-          "name": "2倍做空金礦指數ETF-Direxion",
+          "code": "DRIP",
+          "name": "2倍做空標普油氣出口與生產ETF-Direxion",
           "market": "US",
-          "weight_pct": 14.820418299999998,
-          "cost_price": 42.169153884,
-          "current_price": 41.85,
-          "return_pct": -0.756842
+          "weight_pct": 10.0333721,
+          "cost_price": 46.159560656,
+          "current_price": 46.11,
+          "return_pct": -0.1073681
         },
         {
-          "code": "FAZ",
-          "name": "3倍做空金融指數ETF-Direxion",
+          "code": "TMF",
+          "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.1517976,
-          "cost_price": 36.098993785,
-          "current_price": 36.7759,
-          "return_pct": 1.8751387000000002
+          "weight_pct": 10.0116361,
+          "cost_price": 30.340003097,
+          "current_price": 30.305,
+          "return_pct": -0.1153695
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.6443878
+          "weight_pct": 99.99144960000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 79.64154599999999
+          "weight_pct": 65.06667390000001
         },
         {
           "name": "商業貿易",
-          "weight_pct": 20.002841800000002
+          "weight_pct": 20.0659108
+        },
+        {
+          "name": "電子",
+          "weight_pct": 14.858864899999999
         }
       ]
     },
@@ -85,58 +98,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T22:40:49+08:00",
-      "invested_pct": 99.657535,
-      "cash_pct": 0.34246500000000424,
-      "weighted_return_pct": -0.329466653049403,
-      "position_count": 3,
+      "updated_at": "2026-12-11T23:40:48+08:00",
+      "invested_pct": 70.6341337,
+      "cash_pct": 29.365866299999993,
+      "weighted_return_pct": 0.49151837184664715,
+      "position_count": 2,
       "positions": [
-        {
-          "code": "07226",
-          "name": "南方兩倍做多恆科",
-          "market": "HK",
-          "weight_pct": 41.2468359,
-          "cost_price": 1.862,
-          "current_price": 1.852,
-          "return_pct": -0.5370569000000001
-        },
-        {
-          "code": "DUST",
-          "name": "2倍做空金礦指數ETF-Direxion",
-          "market": "US",
-          "weight_pct": 29.4479773,
-          "cost_price": 42.094644893,
-          "current_price": 41.85,
-          "return_pct": -0.5811782
-        },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 28.9627218,
-          "cost_price": 90.05,
-          "current_price": 90.25,
-          "return_pct": 0.2220988
+          "weight_pct": 40.4352372,
+          "cost_price": 90.038789242,
+          "current_price": 90.64,
+          "return_pct": 0.6677242
+        },
+        {
+          "code": "ZSL",
+          "name": "2倍做空白银ETF-Proshares",
+          "market": "US",
+          "weight_pct": 30.1988965,
+          "cost_price": 48.825110314,
+          "current_price": 48.9499,
+          "return_pct": 0.2555851
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 58.410699099999995
-        },
-        {
-          "name": "港股",
-          "weight_pct": 41.2468359
+          "weight_pct": 70.6341337
         }
       ],
       "by_industry": [
         {
-          "name": "其他",
-          "weight_pct": 70.6948132
+          "name": "商業貿易",
+          "weight_pct": 40.4352372
         },
         {
-          "name": "商業貿易",
-          "weight_pct": 28.9627218
+          "name": "其他",
+          "weight_pct": 30.1988965
         }
       ]
     }
