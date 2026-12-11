@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:40:52+08:00",
-  "generated_at_utc": "2026-12-11T13:40:52+00:00",
+  "generated_at": "2026-12-11T22:40:49+08:00",
+  "generated_at_utc": "2026-12-11T14:40:49+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,68 +10,72 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T21:40:51+08:00",
-      "invested_pct": 89.7218364,
-      "cash_pct": 10.2781636,
-      "weighted_return_pct": 0.7772935393032347,
+      "updated_at": "2026-12-11T22:40:49+08:00",
+      "invested_pct": 99.64438779999999,
+      "cash_pct": 0.35561220000001015,
+      "weighted_return_pct": 0.30466679824764836,
       "position_count": 5,
       "positions": [
         {
           "code": "SGOV",
           "name": "0-3月美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 34.6467599,
-          "cost_price": 100.246131662,
-          "current_price": 100.5,
-          "return_pct": 0.253245
+          "weight_pct": 34.687230299999996,
+          "cost_price": 100.24604666,
+          "current_price": 100.54,
+          "return_pct": 0.2932319
+        },
+        {
+          "code": "PDD",
+          "name": "拼多多",
+          "market": "US",
+          "weight_pct": 20.002841800000002,
+          "cost_price": 90.02,
+          "current_price": 90.24,
+          "return_pct": 0.2443901
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 19.902492799999997,
-          "cost_price": 81.490007212,
-          "current_price": 81.55,
-          "return_pct": 0.0736198
+          "weight_pct": 19.9820998,
+          "cost_price": 81.489990109,
+          "current_price": 81.795,
+          "return_pct": 0.3742912
         },
         {
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 15.1310309,
-          "cost_price": 42.168948528,
-          "current_price": 42.76,
-          "return_pct": 1.4016272
+          "weight_pct": 14.820418299999998,
+          "cost_price": 42.169153884,
+          "current_price": 41.85,
+          "return_pct": -0.756842
         },
         {
           "code": "FAZ",
           "name": "3倍做空金融指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.0418293,
-          "cost_price": 36.098,
-          "current_price": 36.48,
-          "return_pct": 1.0582304
-        },
-        {
-          "code": "TZA",
-          "name": "3倍做空小盤股ETF-Direxion",
-          "market": "US",
-          "weight_pct": 9.9997235,
-          "cost_price": 52.049934529,
-          "current_price": 53.49,
-          "return_pct": 2.7666999000000003
+          "weight_pct": 10.1517976,
+          "cost_price": 36.098993785,
+          "current_price": 36.7759,
+          "return_pct": 1.8751387000000002
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 89.7218364
+          "weight_pct": 99.6443878
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 89.7218364
+          "weight_pct": 79.64154599999999
+        },
+        {
+          "name": "商業貿易",
+          "weight_pct": 20.002841800000002
         }
       ]
     },
@@ -81,17 +85,17 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-11T21:40:52+08:00",
-      "invested_pct": 70.89689920000001,
-      "cash_pct": 29.103100799999993,
-      "weighted_return_pct": 0.3557644161838836,
-      "position_count": 2,
+      "updated_at": "2026-12-11T22:40:49+08:00",
+      "invested_pct": 99.657535,
+      "cash_pct": 0.34246500000000424,
+      "weighted_return_pct": -0.329466653049403,
+      "position_count": 3,
       "positions": [
         {
           "code": "07226",
           "name": "南方兩倍做多恆科",
           "market": "HK",
-          "weight_pct": 41.0007565,
+          "weight_pct": 41.2468359,
           "cost_price": 1.862,
           "current_price": 1.852,
           "return_pct": -0.5370569000000001
@@ -100,26 +104,39 @@
           "code": "DUST",
           "name": "2倍做空金礦指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 29.8961427,
-          "cost_price": 42.094811468,
-          "current_price": 42.76,
-          "return_pct": 1.5802150000000001
+          "weight_pct": 29.4479773,
+          "cost_price": 42.094644893,
+          "current_price": 41.85,
+          "return_pct": -0.5811782
+        },
+        {
+          "code": "PDD",
+          "name": "拼多多",
+          "market": "US",
+          "weight_pct": 28.9627218,
+          "cost_price": 90.05,
+          "current_price": 90.25,
+          "return_pct": 0.2220988
         }
       ],
       "by_market": [
         {
-          "name": "港股",
-          "weight_pct": 41.0007565
+          "name": "美股",
+          "weight_pct": 58.410699099999995
         },
         {
-          "name": "美股",
-          "weight_pct": 29.8961427
+          "name": "港股",
+          "weight_pct": 41.2468359
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 70.8968992
+          "weight_pct": 70.6948132
+        },
+        {
+          "name": "商業貿易",
+          "weight_pct": 28.9627218
         }
       ]
     }
