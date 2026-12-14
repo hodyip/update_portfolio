@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T04:40:52+08:00",
-  "generated_at_utc": "2026-12-11T20:40:52+00:00",
+  "generated_at": "2026-12-14T21:40:53+08:00",
+  "generated_at_utc": "2026-12-14T13:40:53+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,94 +10,94 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-12T04:40:51+08:00",
-      "invested_pct": 99.81186960000001,
-      "cash_pct": 0.18813039999999148,
-      "weighted_return_pct": 0.15465192646716228,
+      "updated_at": "2026-12-14T21:40:52+08:00",
+      "invested_pct": 99.8130685,
+      "cash_pct": 0.18693150000000003,
+      "weighted_return_pct": 0.7649918187369585,
       "position_count": 7,
       "positions": [
         {
           "code": "COHR",
           "name": "Coherent",
           "market": "US",
-          "weight_pct": 25.036574299999998,
+          "weight_pct": 25.106534800000002,
           "cost_price": 252.863367573,
-          "current_price": 253.5621,
-          "return_pct": 0.27632809999999997
+          "current_price": 255.83,
+          "return_pct": 1.1732156
         },
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 20.268371600000002,
+          "weight_pct": 20.1052869,
           "cost_price": 90.016180066,
-          "current_price": 91.7,
-          "return_pct": 1.8705747000000001
+          "current_price": 91.52,
+          "return_pct": 1.6706107000000001
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 19.6828681,
+          "weight_pct": 19.9531754,
           "cost_price": 148.330594205,
-          "current_price": 146.115,
-          "return_pct": -1.4936866
+          "current_price": 149.03,
+          "return_pct": 0.4715182
         },
         {
           "code": "DRIP",
           "name": "2倍做空標普油氣出口與生產ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.116469200000001,
+          "weight_pct": 10.1359194,
           "cost_price": 46.159274309,
-          "current_price": 46.485,
-          "return_pct": 0.705656
+          "current_price": 46.86,
+          "return_pct": 1.5180605
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 10.1022655,
+          "weight_pct": 10.034554,
           "cost_price": 81.095086081,
-          "current_price": 81.83,
-          "return_pct": 0.9062373
+          "current_price": 81.78,
+          "return_pct": 0.8445813
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 9.911909300000001,
+          "weight_pct": 9.8334471,
           "cost_price": 30.340051256,
-          "current_price": 30.025,
-          "return_pct": -1.0384005
+          "current_price": 29.97,
+          "return_pct": -1.2196791
         },
         {
           "code": "SOXL",
           "name": "三倍做多半導體ETF-Direxion",
           "market": "US",
-          "weight_pct": 4.6934116,
+          "weight_pct": 4.6441509,
           "cost_price": 34.3185,
-          "current_price": 33.88,
-          "return_pct": -1.2777365
+          "current_price": 33.73,
+          "return_pct": -1.7148185
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.81186960000001
+          "weight_pct": 99.8130685
         }
       ],
       "by_industry": [
         {
           "name": "電子",
-          "weight_pct": 44.7194424
+          "weight_pct": 45.059710200000005
         },
         {
           "name": "其他",
-          "weight_pct": 34.8240556
+          "weight_pct": 34.6480714
         },
         {
           "name": "商業貿易",
-          "weight_pct": 20.268371600000002
+          "weight_pct": 20.1052869
         }
       ]
     },
@@ -107,54 +107,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-12T04:40:52+08:00",
-      "invested_pct": 99.12805749999998,
-      "cash_pct": 0.8719425000000172,
-      "weighted_return_pct": 1.353665051541967,
+      "updated_at": "2026-12-14T21:40:53+08:00",
+      "invested_pct": 99.0971093,
+      "cash_pct": 0.9028907000000004,
+      "weighted_return_pct": 0.8856032495137287,
       "position_count": 3,
       "positions": [
         {
           "code": "PDD",
           "name": "拼多多",
           "market": "US",
-          "weight_pct": 40.7061703,
+          "weight_pct": 40.807467800000005,
           "cost_price": 90.039114268,
-          "current_price": 91.69,
-          "return_pct": 1.8335206
+          "current_price": 91.52,
+          "return_pct": 1.6447138
         },
         {
           "code": "NVDL",
           "name": "2倍做多NVDA ETF-GraniteShares",
           "market": "US",
-          "weight_pct": 29.5002893,
+          "weight_pct": 29.436643200000002,
           "cost_price": 9.6024,
-          "current_price": 9.7532,
-          "return_pct": 1.5704407
+          "current_price": 9.69,
+          "return_pct": 0.9122718999999999
         },
         {
           "code": "CWEB",
           "name": "2倍做多中國互聯網股票ETF-Direxion",
           "market": "US",
-          "weight_pct": 28.921597900000002,
+          "weight_pct": 28.8529983,
           "cost_price": 14.872009413,
-          "current_price": 14.94,
-          "return_pct": 0.45717149999999995
+          "current_price": 14.84,
+          "return_pct": -0.2152326
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.1280575
+          "weight_pct": 99.0971093
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 58.4218872
+          "weight_pct": 58.2896415
         },
         {
           "name": "商業貿易",
-          "weight_pct": 40.7061703
+          "weight_pct": 40.807467800000005
         }
       ]
     }
