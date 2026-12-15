@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T23:40:52+08:00",
-  "generated_at_utc": "2026-12-15T15:40:52+00:00",
+  "generated_at": "2026-12-16T01:40:49+08:00",
+  "generated_at_utc": "2026-12-15T17:40:49+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,80 +10,80 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-15T23:40:51+08:00",
-      "invested_pct": 75.77375789999999,
-      "cash_pct": 24.226242100000007,
-      "weighted_return_pct": 1.066673220530093,
+      "updated_at": "2026-12-16T01:40:49+08:00",
+      "invested_pct": 90.06466100000002,
+      "cash_pct": 9.935338999999985,
+      "weighted_return_pct": 1.8090607087067796,
       "position_count": 5,
       "positions": [
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 25.072832499999997,
-          "cost_price": 81.656738844,
-          "current_price": 82.04,
-          "return_pct": 0.4693564
+          "weight_pct": 25.0184615,
+          "cost_price": 81.656705903,
+          "current_price": 82.235,
+          "return_pct": 0.7082016
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 20.946066899999998,
-          "cost_price": 148.307557785,
-          "current_price": 156.42,
-          "return_pct": 5.4700127
-        },
-        {
-          "code": "CHWY",
-          "name": "Chewy",
-          "market": "US",
-          "weight_pct": 9.9607216,
-          "cost_price": 27.970128709,
-          "current_price": 27.395,
-          "return_pct": -2.0562247
-        },
-        {
-          "code": "TMF",
-          "name": "3倍做多20年期以上國債ETF-Direxion",
-          "market": "US",
-          "weight_pct": 9.9501168,
-          "cost_price": 30.340123077,
-          "current_price": 30.25,
-          "return_pct": -0.2970426
+          "weight_pct": 21.2883357,
+          "cost_price": 148.309969211,
+          "current_price": 159.65,
+          "return_pct": 7.6461689
         },
         {
           "code": "TSLA",
           "name": "特斯拉",
           "market": "US",
-          "weight_pct": 9.8440201,
-          "cost_price": 378.668645665,
-          "current_price": 370.175,
-          "return_pct": -2.2430285000000003
+          "weight_pct": 18.7213459,
+          "cost_price": 374.628757615,
+          "current_price": 368.56,
+          "return_pct": -1.6199391
+        },
+        {
+          "code": "CRWD",
+          "name": "CrowdStrike",
+          "market": "US",
+          "weight_pct": 15.0633724,
+          "cost_price": 233.439935317,
+          "current_price": 234.7825,
+          "return_pct": 0.5751221
+        },
+        {
+          "code": "TMF",
+          "name": "3倍做多20年期以上國債ETF-Direxion",
+          "market": "US",
+          "weight_pct": 9.9731455,
+          "cost_price": 30.340140371,
+          "current_price": 30.465,
+          "return_pct": 0.4115328
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 75.7737579
+          "weight_pct": 90.064661
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 35.0229493
+          "weight_pct": 34.991607
         },
         {
           "name": "電子",
-          "weight_pct": 20.946066899999998
-        },
-        {
-          "name": "商業貿易",
-          "weight_pct": 9.9607216
+          "weight_pct": 21.2883357
         },
         {
           "name": "汽車",
-          "weight_pct": 9.8440201
+          "weight_pct": 18.7213459
+        },
+        {
+          "name": "計算機",
+          "weight_pct": 15.0633724
         }
       ]
     },
@@ -93,50 +93,58 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-15T23:40:52+08:00",
-      "invested_pct": 99.58697570000001,
-      "cash_pct": 0.41302429999998935,
-      "weighted_return_pct": -2.109390803805606,
+      "updated_at": "2026-12-16T01:40:49+08:00",
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "weighted_return_pct": -0.006418473283147286,
       "position_count": 3,
       "positions": [
         {
-          "code": "AAOZ",
-          "name": "2倍做空AAOI ETF-Tradr",
+          "code": "SVIX",
+          "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 39.5655921,
-          "cost_price": 50.82,
-          "current_price": 49.9,
-          "return_pct": -1.8103109
+          "weight_pct": 39.741343,
+          "cost_price": 16.74,
+          "current_price": 16.63,
+          "return_pct": -0.6571087
         },
         {
-          "code": "SQQQ",
-          "name": "三倍做空納指ETF-ProShares",
+          "code": "LSCC",
+          "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 32.1447912,
-          "cost_price": 49.4199,
-          "current_price": 49.28,
-          "return_pct": -0.2830843
+          "weight_pct": 30.2705043,
+          "cost_price": 158.24,
+          "current_price": 159.65,
+          "return_pct": 0.8910516
         },
         {
-          "code": "ZSL",
-          "name": "2倍做空白银ETF-Proshares",
+          "code": "CRWD",
+          "name": "CrowdStrike",
           "market": "US",
-          "weight_pct": 27.8765924,
-          "cost_price": 51.374688876,
-          "current_price": 48.991,
-          "return_pct": -4.6398118
+          "weight_pct": 29.988152699999997,
+          "cost_price": 234.9,
+          "current_price": 234.7825,
+          "return_pct": -0.0500213
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5869757
+          "weight_pct": 100.0
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 99.5869757
+          "weight_pct": 39.741343
+        },
+        {
+          "name": "電子",
+          "weight_pct": 30.2705043
+        },
+        {
+          "name": "計算機",
+          "weight_pct": 29.988152699999997
         }
       ]
     }
