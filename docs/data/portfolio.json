@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:40:47+08:00",
-  "generated_at_utc": "2026-12-14T20:40:47+00:00",
+  "generated_at": "2026-12-15T21:40:52+08:00",
+  "generated_at_utc": "2026-12-15T13:40:52+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,89 +10,89 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-15T04:40:47+08:00",
-      "invested_pct": 81.84925370000002,
-      "cash_pct": 18.15074629999998,
-      "weighted_return_pct": 0.9618949796496573,
+      "updated_at": "2026-12-15T21:40:51+08:00",
+      "invested_pct": 81.77276379999999,
+      "cash_pct": 18.227236200000007,
+      "weighted_return_pct": 0.42531947118203894,
       "position_count": 6,
       "positions": [
-        {
-          "code": "LSCC",
-          "name": "萊迪思半導體",
-          "market": "US",
-          "weight_pct": 20.977488,
-          "cost_price": 148.33574335,
-          "current_price": 157.07,
-          "return_pct": 5.888167200000001
-        },
         {
           "code": "CSCO",
           "name": "思科",
           "market": "US",
-          "weight_pct": 20.6164957,
+          "weight_pct": 20.635482,
           "cost_price": 123.257075753,
-          "current_price": 119.38,
-          "return_pct": -3.1455197999999998
+          "current_price": 119.01,
+          "return_pct": -3.4457054
+        },
+        {
+          "code": "LSCC",
+          "name": "萊迪思半導體",
+          "market": "US",
+          "weight_pct": 20.6128717,
+          "cost_price": 148.33574335,
+          "current_price": 153.72,
+          "return_pct": 3.629777
         },
         {
           "code": "FAZ",
           "name": "3倍做空金融指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.2505316,
+          "weight_pct": 10.3671497,
           "cost_price": 37.760053019,
-          "current_price": 38.28,
-          "return_pct": 1.3769763000000002
+          "current_price": 38.56,
+          "return_pct": 2.1185007
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 10.060914499999999,
+          "weight_pct": 10.1051696,
           "cost_price": 81.093849101,
-          "current_price": 82.31,
-          "return_pct": 1.4996832999999998
+          "current_price": 82.34,
+          "return_pct": 1.5366775
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 9.9824128,
+          "weight_pct": 10.0341503,
           "cost_price": 30.340115854,
-          "current_price": 30.555,
-          "return_pct": 0.7082509
+          "current_price": 30.59,
+          "return_pct": 0.8236097
         },
         {
           "code": "CHWY",
           "name": "Chewy",
           "market": "US",
-          "weight_pct": 9.961411100000001,
+          "weight_pct": 10.0179405,
           "cost_price": 27.970208275,
-          "current_price": 27.515,
-          "return_pct": -1.6274754999999999
+          "current_price": 27.56,
+          "return_pct": -1.46659
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 81.8492537
+          "weight_pct": 81.7727638
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 30.293858899999996
-        },
-        {
-          "name": "電子",
-          "weight_pct": 20.977488
+          "weight_pct": 30.506469600000003
         },
         {
           "name": "通信",
-          "weight_pct": 20.6164957
+          "weight_pct": 20.635482
+        },
+        {
+          "name": "電子",
+          "weight_pct": 20.6128717
         },
         {
           "name": "商業貿易",
-          "weight_pct": 9.961411100000001
+          "weight_pct": 10.0179405
         }
       ]
     },
@@ -102,45 +102,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-15T04:40:47+08:00",
-      "invested_pct": 99.5364703,
-      "cash_pct": 0.46352969999999516,
-      "weighted_return_pct": -0.5826010342895306,
+      "updated_at": "2026-12-15T21:40:52+08:00",
+      "invested_pct": 99.5305991,
+      "cash_pct": 0.46940089999999657,
+      "weighted_return_pct": -1.7959615649008782,
       "position_count": 2,
       "positions": [
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 71.10986940000001,
+          "weight_pct": 70.459582,
           "cost_price": 157.799350541,
-          "current_price": 157.07,
-          "return_pct": -0.4622012
+          "current_price": 153.72,
+          "return_pct": -2.5851504000000003
         },
         {
           "code": "ZSL",
           "name": "2倍做空白银ETF-Proshares",
           "market": "US",
-          "weight_pct": 28.426600899999997,
+          "weight_pct": 29.071017100000002,
           "cost_price": 51.37,
-          "current_price": 50.916,
-          "return_pct": -0.8837843
+          "current_price": 51.43,
+          "return_pct": 0.1167997
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5364703
+          "weight_pct": 99.53059909999999
         }
       ],
       "by_industry": [
         {
           "name": "電子",
-          "weight_pct": 71.10986940000001
+          "weight_pct": 70.459582
         },
         {
           "name": "其他",
-          "weight_pct": 28.426600899999997
+          "weight_pct": 29.071017100000002
         }
       ]
     }
