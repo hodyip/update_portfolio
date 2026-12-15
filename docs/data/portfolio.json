@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:40:48+08:00",
-  "generated_at_utc": "2026-12-15T19:40:48+00:00",
+  "generated_at": "2026-12-16T04:40:50+08:00",
+  "generated_at_utc": "2026-12-15T20:40:50+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,89 +10,89 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-16T03:40:47+08:00",
-      "invested_pct": 99.9967765,
-      "cash_pct": 0.0032235000000042646,
-      "weighted_return_pct": 1.4794775323606772,
+      "updated_at": "2026-12-16T04:40:50+08:00",
+      "invested_pct": 99.99677120000001,
+      "cash_pct": 0.0032287999999880412,
+      "weighted_return_pct": 1.3058503899520513,
       "position_count": 6,
       "positions": [
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 25.0664934,
+          "weight_pct": 25.126275399999997,
           "cost_price": 81.656784738,
-          "current_price": 82.255,
-          "return_pct": 0.7325971
+          "current_price": 82.3201,
+          "return_pct": 0.8123211
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 21.3129015,
+          "weight_pct": 21.2224706,
           "cost_price": 148.306888487,
-          "current_price": 159.63,
-          "return_pct": 7.6349195
+          "current_price": 158.7,
+          "return_pct": 7.0078414
         },
         {
           "code": "TSLA",
           "name": "特斯拉",
           "market": "US",
-          "weight_pct": 18.689393900000002,
+          "weight_pct": 18.7102343,
           "cost_price": 374.628524126,
-          "current_price": 367.35,
-          "return_pct": -1.9428644
+          "current_price": 367.175,
+          "return_pct": -1.9895772999999999
         },
         {
           "code": "CRWD",
           "name": "CrowdStrike",
           "market": "US",
-          "weight_pct": 14.9992423,
+          "weight_pct": 15.013148500000002,
           "cost_price": 233.439999986,
-          "current_price": 233.415,
-          "return_pct": -0.0107094
+          "current_price": 233.26,
+          "return_pct": -0.0771076
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 9.9954245,
+          "weight_pct": 10.034327699999999,
           "cost_price": 30.340145038,
-          "current_price": 30.485,
-          "return_pct": 0.47743660000000004
+          "current_price": 30.555,
+          "return_pct": 0.708154
         },
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 9.9333209,
+          "weight_pct": 9.8903147,
           "cost_price": 55.05,
-          "current_price": 54.97,
-          "return_pct": -0.1453224
+          "current_price": 54.645,
+          "return_pct": -0.7356948
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.9967765
+          "weight_pct": 99.9967712
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 44.995238799999996
+          "weight_pct": 45.0509178
         },
         {
           "name": "電子",
-          "weight_pct": 21.3129015
+          "weight_pct": 21.2224706
         },
         {
           "name": "汽車",
-          "weight_pct": 18.689393900000002
+          "weight_pct": 18.7102343
         },
         {
           "name": "計算機",
-          "weight_pct": 14.9992423
+          "weight_pct": 15.013148500000002
         }
       ]
     },
@@ -102,38 +102,38 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-16T03:40:48+08:00",
+      "updated_at": "2026-12-16T04:40:50+08:00",
       "invested_pct": 100.0,
       "cash_pct": 0.0,
-      "weighted_return_pct": 0.6791167507178428,
+      "weighted_return_pct": 0.03056985634836522,
       "position_count": 3,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 40.3266827,
+          "weight_pct": 40.1391798,
           "cost_price": 16.74,
-          "current_price": 16.99,
-          "return_pct": 1.4934289
+          "current_price": 16.803,
+          "return_pct": 0.3763441
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 30.0617373,
+          "weight_pct": 30.078698199999998,
           "cost_price": 158.24,
-          "current_price": 159.63,
-          "return_pct": 0.8784125
+          "current_price": 158.7,
+          "return_pct": 0.2906977
         },
         {
           "code": "CRWD",
           "name": "CrowdStrike",
           "market": "US",
-          "weight_pct": 29.61158,
+          "weight_pct": 29.782122,
           "cost_price": 234.9,
-          "current_price": 233.415,
-          "return_pct": -0.6321839
+          "current_price": 233.26,
+          "return_pct": -0.6981694
         }
       ],
       "by_market": [
@@ -145,15 +145,15 @@
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 40.3266827
+          "weight_pct": 40.1391798
         },
         {
           "name": "電子",
-          "weight_pct": 30.0617373
+          "weight_pct": 30.078698199999998
         },
         {
           "name": "計算機",
-          "weight_pct": 29.61158
+          "weight_pct": 29.782122
         }
       ]
     }
