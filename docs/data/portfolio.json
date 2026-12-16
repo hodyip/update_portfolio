@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T00:40:49+08:00",
-  "generated_at_utc": "2026-12-16T16:40:49+00:00",
+  "generated_at": "2026-12-17T01:40:50+08:00",
+  "generated_at_utc": "2026-12-16T17:40:50+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,54 +10,67 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T00:40:49+08:00",
-      "invested_pct": 57.0284582,
-      "cash_pct": 42.9715418,
-      "weighted_return_pct": 4.4796570510012135,
-      "position_count": 3,
+      "updated_at": "2026-12-17T01:40:50+08:00",
+      "invested_pct": 82.2111636,
+      "cash_pct": 17.788836399999994,
+      "weighted_return_pct": 3.705962349131782,
+      "position_count": 4,
       "positions": [
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 24.8785047,
-          "cost_price": 81.656680634,
-          "current_price": 81.58,
-          "return_pct": -0.0939061
+          "weight_pct": 24.699205499999998,
+          "cost_price": 81.656709614,
+          "current_price": 81.335,
+          "return_pct": -0.3939782
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 22.1651783,
-          "cost_price": 148.309490068,
-          "current_price": 165.71,
-          "return_pct": 11.732566799999999
+          "weight_pct": 22.483336400000002,
+          "cost_price": 148.322105652,
+          "current_price": 168.66,
+          "return_pct": 13.711977899999999
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 9.9847752,
-          "cost_price": 74.623177349,
-          "current_price": 74.455,
-          "return_pct": -0.22536879999999998
+          "weight_pct": 20.0755175,
+          "cost_price": 74.796337418,
+          "current_price": 75.25,
+          "return_pct": 0.6065305
+        },
+        {
+          "code": "FFIV",
+          "name": "F5 Inc",
+          "market": "US",
+          "weight_pct": 14.9531042,
+          "cost_price": 441.32,
+          "current_price": 439.53,
+          "return_pct": -0.4056014
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 57.028458199999996
+          "weight_pct": 82.2111636
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 34.8632799
+          "weight_pct": 44.774723
         },
         {
           "name": "電子",
-          "weight_pct": 22.1651783
+          "weight_pct": 22.483336400000002
+        },
+        {
+          "name": "計算機",
+          "weight_pct": 14.9531042
         }
       ]
     },
@@ -67,45 +80,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T00:40:49+08:00",
-      "invested_pct": 70.6702049,
-      "cash_pct": 29.3297951,
-      "weighted_return_pct": 1.473961269834613,
-      "position_count": 2,
+      "updated_at": "2026-12-17T01:40:50+08:00",
+      "invested_pct": 99.0771933,
+      "cash_pct": 0.9228066999999953,
+      "weighted_return_pct": 2.8967720565292776,
+      "position_count": 3,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 39.3885401,
-          "cost_price": 16.740023071,
-          "current_price": 16.555,
-          "return_pct": -1.1052737
+          "weight_pct": 39.7326195,
+          "cost_price": 16.740127319,
+          "current_price": 16.98,
+          "return_pct": 1.4329203000000001
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 31.281664799999998,
-          "cost_price": 158.238569591,
-          "current_price": 165.71,
-          "return_pct": 4.7216241
+          "weight_pct": 31.211984700000002,
+          "cost_price": 158.216090853,
+          "current_price": 168.66,
+          "return_pct": 6.601041100000001
+        },
+        {
+          "code": "GDXU",
+          "name": "三倍做多黃金礦業ETN-MicroSectors",
+          "market": "US",
+          "weight_pct": 28.1325891,
+          "cost_price": 49.0707,
+          "current_price": 49.49,
+          "return_pct": 0.8544814
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 70.6702049
+          "weight_pct": 99.0771933
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 39.3885401
+          "weight_pct": 67.8652086
         },
         {
           "name": "電子",
-          "weight_pct": 31.281664799999998
+          "weight_pct": 31.211984700000002
         }
       ]
     }
