@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:40:48+08:00",
-  "generated_at_utc": "2026-12-17T15:40:48+00:00",
+  "generated_at": "2026-12-18T00:40:48+08:00",
+  "generated_at_utc": "2026-12-17T16:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,98 +10,98 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T23:40:48+08:00",
-      "invested_pct": 99.96586370000001,
-      "cash_pct": 0.03413629999998591,
-      "weighted_return_pct": 7.306379215797085,
+      "updated_at": "2026-12-18T00:40:48+08:00",
+      "invested_pct": 99.9661758,
+      "cash_pct": 0.03382419999999797,
+      "weighted_return_pct": 8.431830116212526,
       "position_count": 7,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 19.8824328,
+          "weight_pct": 19.713041,
           "cost_price": 74.80532035,
-          "current_price": 76.59,
-          "return_pct": 2.3857657
+          "current_price": 76.638,
+          "return_pct": 2.4499322
         },
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 19.057112500000002,
+          "weight_pct": 18.9570494,
           "cost_price": 46.112829724,
-          "current_price": 45.85,
-          "return_pct": -0.5699709
+          "current_price": 46.03,
+          "return_pct": -0.179624
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 18.11748,
+          "weight_pct": 18.2922742,
           "cost_price": 140.893619241,
-          "current_price": 180.89,
-          "return_pct": 28.3876452
+          "current_price": 184.32,
+          "return_pct": 30.822106100000003
         },
         {
           "code": "BE",
           "name": "Bloom Energy",
           "market": "US",
-          "weight_pct": 14.9125394,
+          "weight_pct": 14.9587471,
           "cost_price": 207.277393944,
-          "current_price": 212.1495,
-          "return_pct": 2.3505246
+          "current_price": 214.77,
+          "return_pct": 3.6147724
         },
         {
           "code": "TQQQ",
           "name": "三倍做多納指ETF-ProShares",
           "market": "US",
-          "weight_pct": 13.009993999999999,
+          "weight_pct": 13.1521496,
           "cost_price": 44.553988508,
-          "current_price": 49.52,
-          "return_pct": 11.1460537
+          "current_price": 50.5229,
+          "return_pct": 13.3970306
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 10.1155881,
+          "weight_pct": 10.0731578,
           "cost_price": 441.394111194,
-          "current_price": 444.735,
-          "return_pct": 0.7568947
+          "current_price": 446.955,
+          "return_pct": 1.2598466
         },
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 4.870716900000001,
+          "weight_pct": 4.819756699999999,
           "cost_price": 53.370227558,
-          "current_price": 52.47,
-          "return_pct": -1.6867598000000001
+          "current_price": 52.4,
+          "return_pct": -1.8179191000000001
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.9658637
+          "weight_pct": 99.9661758
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 56.820256199999996
+          "weight_pct": 56.6419967
         },
         {
           "name": "電子",
-          "weight_pct": 18.11748
+          "weight_pct": 18.2922742
         },
         {
           "name": "機械設備",
-          "weight_pct": 14.9125394
+          "weight_pct": 14.9587471
         },
         {
           "name": "計算機",
-          "weight_pct": 10.1155881
+          "weight_pct": 10.0731578
         }
       ]
     },
@@ -111,54 +111,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T23:40:48+08:00",
-      "invested_pct": 99.5416339,
-      "cash_pct": 0.4583661000000063,
-      "weighted_return_pct": 9.294884392649896,
+      "updated_at": "2026-12-18T00:40:48+08:00",
+      "invested_pct": 99.5439159,
+      "cash_pct": 0.4560840999999982,
+      "weighted_return_pct": 9.960785083369917,
       "position_count": 3,
       "positions": [
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 43.9457967,
+          "weight_pct": 43.668689,
           "cost_price": 50.606459664,
-          "current_price": 52.47,
-          "return_pct": 3.6824159
+          "current_price": 52.4,
+          "return_pct": 3.5440937
         },
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 40.1306537,
+          "weight_pct": 40.1952445,
           "cost_price": 16.74051589,
-          "current_price": 18.125,
-          "return_pct": 8.2702595
+          "current_price": 18.245,
+          "return_pct": 8.9870833
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 15.465183499999998,
+          "weight_pct": 15.6799824,
           "cost_price": 141.428535894,
-          "current_price": 180.89,
-          "return_pct": 27.9020523
+          "current_price": 184.32,
+          "return_pct": 30.3273055
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.54163390000001
+          "weight_pct": 99.5439159
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 84.0764504
+          "weight_pct": 83.8639335
         },
         {
           "name": "電子",
-          "weight_pct": 15.465183499999998
+          "weight_pct": 15.6799824
         }
       ]
     }
