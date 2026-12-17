@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T01:40:51+08:00",
-  "generated_at_utc": "2026-12-17T17:40:51+00:00",
+  "generated_at": "2026-12-18T02:40:55+08:00",
+  "generated_at_utc": "2026-12-17T18:40:55+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,98 +10,98 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-18T01:40:50+08:00",
-      "invested_pct": 99.96621819999999,
-      "cash_pct": 0.03378180000001407,
-      "weighted_return_pct": 8.46867321602461,
+      "updated_at": "2026-12-18T02:40:54+08:00",
+      "invested_pct": 99.9663528,
+      "cash_pct": 0.03364720000000432,
+      "weighted_return_pct": 8.934032503094699,
       "position_count": 7,
       "positions": [
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 19.8574726,
+          "weight_pct": 19.7831486,
           "cost_price": 74.80532035,
-          "current_price": 77.2961,
-          "return_pct": 3.3296825
+          "current_price": 77.315,
+          "return_pct": 3.3549481
         },
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 18.9580386,
+          "weight_pct": 19.0340481,
           "cost_price": 46.112829724,
-          "current_price": 46.09,
-          "return_pct": -0.0495084
+          "current_price": 46.46,
+          "return_pct": 0.7528713
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 18.106861199999997,
+          "weight_pct": 18.1580832,
           "cost_price": 140.893619241,
-          "current_price": 182.68,
-          "return_pct": 29.658107299999998
+          "current_price": 183.93,
+          "return_pct": 30.5453015
         },
         {
           "code": "BE",
           "name": "Bloom Energy",
           "market": "US",
-          "weight_pct": 14.8482301,
+          "weight_pct": 14.848624599999999,
           "cost_price": 207.277393944,
-          "current_price": 213.45,
-          "return_pct": 2.9779446000000003
+          "current_price": 214.31,
+          "return_pct": 3.3928476
         },
         {
           "code": "TQQQ",
           "name": "三倍做多納指ETF-ProShares",
           "market": "US",
-          "weight_pct": 13.203858299999998,
+          "weight_pct": 13.224973700000001,
           "cost_price": 44.553988508,
-          "current_price": 50.785,
-          "return_pct": 13.9853057
+          "current_price": 51.0698,
+          "return_pct": 14.624530199999999
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 10.0388482,
+          "weight_pct": 9.9788198,
           "cost_price": 441.394111194,
-          "current_price": 445.99,
-          "return_pct": 1.0412211
+          "current_price": 445.0975,
+          "return_pct": 0.8390209
         },
         {
           "code": "GDXU",
           "name": "三倍做多黃金礦業ETN-MicroSectors",
           "market": "US",
-          "weight_pct": 4.9529092,
+          "weight_pct": 4.9386548,
           "cost_price": 53.370227558,
-          "current_price": 53.915,
-          "return_pct": 1.0207422000000002
+          "current_price": 53.975,
+          "return_pct": 1.1331644
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.9662182
+          "weight_pct": 99.9663528
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 56.972278700000004
+          "weight_pct": 56.9808252
         },
         {
           "name": "電子",
-          "weight_pct": 18.106861199999997
+          "weight_pct": 18.1580832
         },
         {
           "name": "機械設備",
-          "weight_pct": 14.8482301
+          "weight_pct": 14.848624599999999
         },
         {
           "name": "計算機",
-          "weight_pct": 10.0388482
+          "weight_pct": 9.9788198
         }
       ]
     },
@@ -111,54 +111,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-18T01:40:51+08:00",
-      "invested_pct": 99.66156289999999,
-      "cash_pct": 0.33843710000000726,
-      "weighted_return_pct": 8.726507883815572,
+      "updated_at": "2026-12-18T02:40:55+08:00",
+      "invested_pct": 99.6605683,
+      "cash_pct": 0.3394317000000058,
+      "weighted_return_pct": 8.484846849311028,
       "position_count": 3,
       "positions": [
         {
           "code": "LABU",
           "name": "三倍做多生物技術ETF-Direxion",
           "market": "US",
-          "weight_pct": 43.8959422,
+          "weight_pct": 43.8037726,
           "cost_price": 254.21,
-          "current_price": 254.78,
-          "return_pct": 0.22422409999999998
+          "current_price": 253.5,
+          "return_pct": -0.2792966
         },
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 40.339712999999996,
+          "weight_pct": 40.2796885,
           "cost_price": 16.740684878,
-          "current_price": 18.4414,
-          "return_pct": 10.1591729
+          "current_price": 18.36,
+          "return_pct": 9.672932300000001
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 15.4259077,
+          "weight_pct": 15.5771072,
           "cost_price": 141.421553468,
-          "current_price": 182.68,
-          "return_pct": 29.1740866
+          "current_price": 183.93,
+          "return_pct": 30.0579689
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.6615629
+          "weight_pct": 99.6605683
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 84.2356552
+          "weight_pct": 84.0834611
         },
         {
           "name": "電子",
-          "weight_pct": 15.4259077
+          "weight_pct": 15.5771072
         }
       ]
     }
