@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:40:49+08:00",
-  "generated_at_utc": "2026-12-17T14:40:49+00:00",
+  "generated_at": "2026-12-17T23:40:48+08:00",
+  "generated_at_utc": "2026-12-17T15:40:48+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,89 +10,98 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T22:40:49+08:00",
-      "invested_pct": 99.835775,
-      "cash_pct": 0.16422500000000184,
-      "weighted_return_pct": 5.484424765175886,
-      "position_count": 6,
+      "updated_at": "2026-12-17T23:40:48+08:00",
+      "invested_pct": 99.96586370000001,
+      "cash_pct": 0.03413629999998591,
+      "weighted_return_pct": 7.306379215797085,
+      "position_count": 7,
       "positions": [
-        {
-          "code": "LSCC",
-          "name": "萊迪思半導體",
-          "market": "US",
-          "weight_pct": 22.5847797,
-          "cost_price": 148.249655566,
-          "current_price": 173.32,
-          "return_pct": 16.9108956
-        },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 20.2050004,
-          "cost_price": 74.802096412,
-          "current_price": 77.04,
-          "return_pct": 2.9917659
-        },
-        {
-          "code": "TQQQ",
-          "name": "三倍做多納指ETF-ProShares",
-          "market": "US",
-          "weight_pct": 18.1029078,
-          "cost_price": 45.969031092,
-          "current_price": 48.67,
-          "return_pct": 5.8756272
-        },
-        {
-          "code": "BE",
-          "name": "Bloom Energy",
-          "market": "US",
-          "weight_pct": 14.8848854,
-          "cost_price": 207.267145966,
-          "current_price": 209.6709,
-          "return_pct": 1.1597371
-        },
-        {
-          "code": "FFIV",
-          "name": "F5 Inc",
-          "market": "US",
-          "weight_pct": 14.5940919,
-          "cost_price": 441.31584005,
-          "current_price": 437.105,
-          "return_pct": -0.9541557
+          "weight_pct": 19.8824328,
+          "cost_price": 74.80532035,
+          "current_price": 76.59,
+          "return_pct": 2.3857657
         },
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 9.464109800000001,
-          "cost_price": 45.87,
-          "current_price": 45.65,
-          "return_pct": -0.4796163
+          "weight_pct": 19.057112500000002,
+          "cost_price": 46.112829724,
+          "current_price": 45.85,
+          "return_pct": -0.5699709
+        },
+        {
+          "code": "LSCC",
+          "name": "萊迪思半導體",
+          "market": "US",
+          "weight_pct": 18.11748,
+          "cost_price": 140.893619241,
+          "current_price": 180.89,
+          "return_pct": 28.3876452
+        },
+        {
+          "code": "BE",
+          "name": "Bloom Energy",
+          "market": "US",
+          "weight_pct": 14.9125394,
+          "cost_price": 207.277393944,
+          "current_price": 212.1495,
+          "return_pct": 2.3505246
+        },
+        {
+          "code": "TQQQ",
+          "name": "三倍做多納指ETF-ProShares",
+          "market": "US",
+          "weight_pct": 13.009993999999999,
+          "cost_price": 44.553988508,
+          "current_price": 49.52,
+          "return_pct": 11.1460537
+        },
+        {
+          "code": "FFIV",
+          "name": "F5 Inc",
+          "market": "US",
+          "weight_pct": 10.1155881,
+          "cost_price": 441.394111194,
+          "current_price": 444.735,
+          "return_pct": 0.7568947
+        },
+        {
+          "code": "GDXU",
+          "name": "三倍做多黃金礦業ETN-MicroSectors",
+          "market": "US",
+          "weight_pct": 4.870716900000001,
+          "cost_price": 53.370227558,
+          "current_price": 52.47,
+          "return_pct": -1.6867598000000001
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.835775
+          "weight_pct": 99.9658637
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 47.772018
+          "weight_pct": 56.820256199999996
         },
         {
           "name": "電子",
-          "weight_pct": 22.5847797
+          "weight_pct": 18.11748
         },
         {
           "name": "機械設備",
-          "weight_pct": 14.8848854
+          "weight_pct": 14.9125394
         },
         {
           "name": "計算機",
-          "weight_pct": 14.5940919
+          "weight_pct": 10.1155881
         }
       ]
     },
@@ -102,54 +111,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-17T22:40:49+08:00",
-      "invested_pct": 99.1187451,
-      "cash_pct": 0.8812549000000018,
-      "weighted_return_pct": 7.779655163865638,
+      "updated_at": "2026-12-17T23:40:48+08:00",
+      "invested_pct": 99.5416339,
+      "cash_pct": 0.4583661000000063,
+      "weighted_return_pct": 9.294884392649896,
       "position_count": 3,
       "positions": [
+        {
+          "code": "GDXU",
+          "name": "三倍做多黃金礦業ETN-MicroSectors",
+          "market": "US",
+          "weight_pct": 43.9457967,
+          "cost_price": 50.606459664,
+          "current_price": 52.47,
+          "return_pct": 3.6824159
+        },
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 39.500436,
-          "cost_price": 16.740127319,
-          "current_price": 17.68,
-          "return_pct": 5.6144894
+          "weight_pct": 40.1306537,
+          "cost_price": 16.74051589,
+          "current_price": 18.125,
+          "return_pct": 8.2702595
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 30.624435,
-          "cost_price": 158.216090853,
-          "current_price": 173.32,
-          "return_pct": 9.5463799
-        },
-        {
-          "code": "GDXU",
-          "name": "三倍做多黃金礦業ETN-MicroSectors",
-          "market": "US",
-          "weight_pct": 28.9938741,
-          "cost_price": 49.0707,
-          "current_price": 53.42,
-          "return_pct": 8.8633339
+          "weight_pct": 15.465183499999998,
+          "cost_price": 141.428535894,
+          "current_price": 180.89,
+          "return_pct": 27.9020523
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.11874510000001
+          "weight_pct": 99.54163390000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 68.4943101
+          "weight_pct": 84.0764504
         },
         {
           "name": "電子",
-          "weight_pct": 30.624435
+          "weight_pct": 15.465183499999998
         }
       ]
     }
