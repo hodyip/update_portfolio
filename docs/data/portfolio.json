@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T03:40:53+08:00",
-  "generated_at_utc": "2026-12-18T19:40:53+00:00",
+  "generated_at": "2026-12-19T04:40:54+08:00",
+  "generated_at_utc": "2026-12-18T20:40:54+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,76 +10,76 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-19T03:40:53+08:00",
-      "invested_pct": 99.1744626,
-      "cash_pct": 0.8255374000000018,
-      "weighted_return_pct": 6.558380443808521,
+      "updated_at": "2026-12-19T04:40:53+08:00",
+      "invested_pct": 99.174104,
+      "cash_pct": 0.8258960000000002,
+      "weighted_return_pct": 6.448515835173711,
       "position_count": 5,
       "positions": [
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 20.663467,
+          "weight_pct": 20.804586,
           "cost_price": 39.195442477,
-          "current_price": 39.11,
-          "return_pct": -0.21799079999999998
+          "current_price": 39.36,
+          "return_pct": 0.41983840000000006
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 20.1971567,
+          "weight_pct": 20.307672099999998,
           "cost_price": 49.169950051,
-          "current_price": 49.65,
-          "return_pct": 0.9763076
+          "current_price": 49.9,
+          "return_pct": 1.4847482
         },
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 20.0089112,
+          "weight_pct": 20.0207339,
           "cost_price": 46.682167778,
-          "current_price": 46.6727,
-          "return_pct": -0.0202814
+          "current_price": 46.68,
+          "return_pct": -0.004643700000000001
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 19.9497029,
+          "weight_pct": 19.7795359,
           "cost_price": 448.400525633,
-          "current_price": 458.69,
-          "return_pct": 2.2947061
+          "current_price": 454.58,
+          "return_pct": 1.3781149
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 18.3552248,
+          "weight_pct": 18.2615761,
           "cost_price": 140.871565619,
-          "current_price": 186.14,
-          "return_pct": 32.1345434
+          "current_price": 185.1099,
+          "return_pct": 31.403309899999996
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.1744626
+          "weight_pct": 99.174104
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 60.810326599999996
+          "weight_pct": 60.891794
         },
         {
           "name": "其他",
-          "weight_pct": 20.0089112
+          "weight_pct": 20.0207339
         },
         {
           "name": "電子",
-          "weight_pct": 18.3552248
+          "weight_pct": 18.2615761
         }
       ]
     },
@@ -89,58 +89,58 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-19T03:40:53+08:00",
-      "invested_pct": 99.3754233,
-      "cash_pct": 0.6245767000000058,
-      "weighted_return_pct": 11.395541263041723,
+      "updated_at": "2026-12-19T04:40:54+08:00",
+      "invested_pct": 99.37430400000001,
+      "cash_pct": 0.6256959999999907,
+      "weighted_return_pct": 11.288355580716567,
       "position_count": 3,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 42.757599899999995,
+          "weight_pct": 43.1090855,
           "cost_price": 16.741870058,
-          "current_price": 19.48,
-          "return_pct": 16.3549826
+          "current_price": 19.605,
+          "return_pct": 17.1016137
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 40.8409994,
+          "weight_pct": 40.5475866,
           "cost_price": 466.12,
-          "current_price": 458.69,
-          "return_pct": -1.5940101000000002
+          "current_price": 454.58,
+          "return_pct": -2.4757573
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 15.776824000000001,
+          "weight_pct": 15.7176319,
           "cost_price": 141.464873207,
-          "current_price": 186.14,
-          "return_pct": 31.5803675
+          "current_price": 185.1099,
+          "return_pct": 30.852200800000002
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.3754233
+          "weight_pct": 99.374304
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 42.757599899999995
+          "weight_pct": 43.1090855
         },
         {
           "name": "計算機",
-          "weight_pct": 40.8409994
+          "weight_pct": 40.5475866
         },
         {
           "name": "電子",
-          "weight_pct": 15.776824000000001
+          "weight_pct": 15.7176319
         }
       ]
     }
