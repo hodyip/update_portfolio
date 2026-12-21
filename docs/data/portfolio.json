@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T02:40:53+08:00",
-  "generated_at_utc": "2026-12-21T18:40:53+00:00",
+  "generated_at": "2026-12-22T03:40:54+08:00",
+  "generated_at_utc": "2026-12-21T19:40:54+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,17 +10,17 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-22T02:40:53+08:00",
-      "invested_pct": 89.6967355,
-      "cash_pct": 10.303264499999997,
-      "weighted_return_pct": 12.449563071048658,
+      "updated_at": "2026-12-22T03:40:53+08:00",
+      "invested_pct": 89.67027200000001,
+      "cash_pct": 10.329727999999989,
+      "weighted_return_pct": 12.012059024955827,
       "position_count": 6,
       "positions": [
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 25.130662100000002,
+          "weight_pct": 25.195208800000003,
           "cost_price": 46.811474751,
           "current_price": 47.71,
           "return_pct": 1.9194551
@@ -29,70 +29,70 @@
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 22.0612438,
+          "weight_pct": 21.848819,
           "cost_price": 49.167861697,
-          "current_price": 54.989,
-          "return_pct": 11.839315599999999
+          "current_price": 54.32,
+          "return_pct": 10.4786707
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 15.135737399999998,
+          "weight_pct": 15.195407399999999,
           "cost_price": 351.657734291,
-          "current_price": 348.4475,
-          "return_pct": -0.9128860000000001
+          "current_price": 348.925,
+          "return_pct": -0.7771005999999999
         },
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 10.1065286,
+          "weight_pct": 10.1654958,
           "cost_price": 40.592994934,
-          "current_price": 38.37,
-          "return_pct": -5.4763019
+          "current_price": 38.495,
+          "return_pct": -5.1683669000000005
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 9.2950619,
+          "weight_pct": 9.3249049,
           "cost_price": 451.260962448,
-          "current_price": 452.8999,
-          "return_pct": 0.3631906
+          "current_price": 453.19,
+          "return_pct": 0.42747719999999995
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 7.9675017,
+          "weight_pct": 7.9404361,
           "cost_price": 89.814742309,
-          "current_price": 188.23,
-          "return_pct": 109.57583930000001
+          "current_price": 187.11,
+          "return_pct": 108.32882800000002
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 89.6967355
+          "weight_pct": 89.670272
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 41.462834300000004
+          "weight_pct": 41.3392197
         },
         {
           "name": "其他",
-          "weight_pct": 25.130662100000002
+          "weight_pct": 25.195208800000003
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 15.135737399999998
+          "weight_pct": 15.195407399999999
         },
         {
           "name": "電子",
-          "weight_pct": 7.9675017
+          "weight_pct": 7.9404361
         }
       ]
     },
@@ -102,45 +102,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-22T02:40:53+08:00",
-      "invested_pct": 80.0436931,
-      "cash_pct": 19.9563069,
-      "weighted_return_pct": 11.610295269527208,
+      "updated_at": "2026-12-22T03:40:54+08:00",
+      "invested_pct": 79.9125581,
+      "cash_pct": 20.0874419,
+      "weighted_return_pct": 10.762311470055595,
       "position_count": 2,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 43.3534473,
+          "weight_pct": 43.430526,
           "cost_price": 16.738286026,
-          "current_price": 19.95,
-          "return_pct": 19.187830599999998
+          "current_price": 19.855,
+          "return_pct": 18.6202695
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 36.6902458,
+          "weight_pct": 36.4820321,
           "cost_price": 53.56595228,
-          "current_price": 54.989,
-          "return_pct": 2.6566273000000002
+          "current_price": 54.32,
+          "return_pct": 1.4076996
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 80.0436931
+          "weight_pct": 79.9125581
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 43.3534473
+          "weight_pct": 43.430526
         },
         {
           "name": "計算機",
-          "weight_pct": 36.6902458
+          "weight_pct": 36.4820321
         }
       ]
     }
