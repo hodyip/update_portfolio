@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T22:41:12+08:00",
-  "generated_at_utc": "2026-12-22T14:41:12+00:00",
+  "generated_at": "2026-12-22T23:40:58+08:00",
+  "generated_at_utc": "2026-12-22T15:40:58+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,98 +10,98 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-22T22:41:11+08:00",
-      "invested_pct": 99.5736843,
-      "cash_pct": 0.4263157000000035,
-      "weighted_return_pct": 9.083122598605119,
+      "updated_at": "2026-12-22T23:40:58+08:00",
+      "invested_pct": 94.57329119999999,
+      "cash_pct": 5.426708800000014,
+      "weighted_return_pct": 8.935023096745066,
       "position_count": 7,
       "positions": [
         {
           "code": "ARKG",
           "name": "基因進化ETF-ARK",
           "market": "US",
-          "weight_pct": 24.9995668,
-          "cost_price": 46.811778655,
-          "current_price": 46.645,
-          "return_pct": -0.356275
-        },
-        {
-          "code": "U",
-          "name": "Unity Software",
-          "market": "US",
-          "weight_pct": 21.6857523,
-          "cost_price": 49.169366759,
-          "current_price": 53.17,
-          "return_pct": 8.136434300000001
-        },
-        {
-          "code": "CRL",
-          "name": "查爾斯河實驗室",
-          "market": "US",
-          "weight_pct": 15.4432273,
-          "cost_price": 351.658064902,
-          "current_price": 349.919306,
-          "return_pct": -0.4944459
+          "weight_pct": 24.998425599999997,
+          "cost_price": 46.810939683,
+          "current_price": 46.2,
+          "return_pct": -1.3051215999999999
         },
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 10.2803453,
-          "cost_price": 40.596051311,
-          "current_price": 38.4801,
-          "return_pct": -5.2122097
+          "weight_pct": 16.9349334,
+          "cost_price": 40.080247438,
+          "current_price": 38.965,
+          "return_pct": -2.7825363
+        },
+        {
+          "code": "CRL",
+          "name": "查爾斯河實驗室",
+          "market": "US",
+          "weight_pct": 15.4614092,
+          "cost_price": 351.66033896,
+          "current_price": 347.74,
+          "return_pct": -1.1148084
+        },
+        {
+          "code": "U",
+          "name": "Unity Software",
+          "market": "US",
+          "weight_pct": 10.0583229,
+          "cost_price": 45.517029075,
+          "current_price": 52.555,
+          "return_pct": 15.462281
         },
         {
           "code": "MRNA",
           "name": "Moderna",
           "market": "US",
-          "weight_pct": 9.941763100000001,
-          "cost_price": 251.9309,
-          "current_price": 249.4597,
-          "return_pct": -0.9809039
+          "weight_pct": 9.8820752,
+          "cost_price": 251.933644298,
+          "current_price": 246.15,
+          "return_pct": -2.2957014
         },
         {
           "code": "FFIV",
           "name": "F5 Inc",
           "market": "US",
-          "weight_pct": 9.4038597,
-          "cost_price": 451.260734925,
-          "current_price": 450.98,
-          "return_pct": -0.062211199999999994
+          "weight_pct": 9.3417988,
+          "cost_price": 451.260916682,
+          "current_price": 444.395,
+          "return_pct": -1.521496
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 7.8191698,
-          "cost_price": 89.589502473,
-          "current_price": 182.22,
-          "return_pct": 103.3943654
+          "weight_pct": 7.8963261000000005,
+          "cost_price": 89.478258545,
+          "current_price": 182.78,
+          "return_pct": 104.273086
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5736843
+          "weight_pct": 94.5732912
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 41.369957299999996
+          "weight_pct": 36.335055100000005
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 25.384990400000003
+          "weight_pct": 25.343484399999998
         },
         {
           "name": "其他",
-          "weight_pct": 24.9995668
+          "weight_pct": 24.998425599999997
         },
         {
           "name": "電子",
-          "weight_pct": 7.8191698
+          "weight_pct": 7.8963261000000005
         }
       ]
     },
@@ -111,58 +111,58 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-22T22:41:12+08:00",
-      "invested_pct": 99.65358950000001,
-      "cash_pct": 0.3464104999999904,
-      "weighted_return_pct": 7.322299083517562,
+      "updated_at": "2026-12-22T23:40:58+08:00",
+      "invested_pct": 99.65164850000001,
+      "cash_pct": 0.3483514999999926,
+      "weighted_return_pct": 6.877412048253621,
       "position_count": 3,
       "positions": [
         {
           "code": "SVIX",
           "name": "1倍做空短期期貨恐慌指數ETF",
           "market": "US",
-          "weight_pct": 43.7180161,
+          "weight_pct": 44.1191893,
           "cost_price": 16.742861844,
-          "current_price": 19.7,
-          "return_pct": 17.662083
+          "current_price": 19.77,
+          "return_pct": 18.0801716
         },
         {
           "code": "U",
           "name": "Unity Software",
           "market": "US",
-          "weight_pct": 36.0975995,
+          "weight_pct": 35.879992,
           "cost_price": 53.567038405,
-          "current_price": 53.17,
-          "return_pct": -0.7411991
+          "current_price": 52.555,
+          "return_pct": -1.8892932
         },
         {
           "code": "MRNA",
           "name": "Moderna",
           "market": "US",
-          "weight_pct": 19.8379739,
+          "weight_pct": 19.6524672,
           "cost_price": 251.45,
-          "current_price": 249.4597,
-          "return_pct": -0.7915291
+          "current_price": 245.75,
+          "return_pct": -2.2668523
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.6535895
+          "weight_pct": 99.65164850000001
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 43.7180161
+          "weight_pct": 44.1191893
         },
         {
           "name": "計算機",
-          "weight_pct": 36.0975995
+          "weight_pct": 35.879992
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 19.8379739
+          "weight_pct": 19.6524672
         }
       ]
     }
