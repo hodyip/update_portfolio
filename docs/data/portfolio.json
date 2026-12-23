@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T00:40:58+08:00",
-  "generated_at_utc": "2026-12-23T16:40:58+00:00",
+  "generated_at": "2026-12-24T01:40:56+08:00",
+  "generated_at_utc": "2026-12-23T17:40:56+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,76 +10,76 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-24T00:40:57+08:00",
-      "invested_pct": 78.0307711,
-      "cash_pct": 21.969228900000005,
-      "weighted_return_pct": -0.1865159646518073,
+      "updated_at": "2026-12-24T01:40:55+08:00",
+      "invested_pct": 77.9625412,
+      "cash_pct": 22.037458799999996,
+      "weighted_return_pct": -0.5820031065722981,
       "position_count": 5,
       "positions": [
         {
           "code": "CIBR",
           "name": "第一信托納斯達克網絡安全ETF",
           "market": "US",
-          "weight_pct": 20.0211774,
+          "weight_pct": 20.027404500000003,
           "cost_price": 118.24,
-          "current_price": 118.305,
-          "return_pct": 0.0549729
+          "current_price": 117.9754,
+          "return_pct": -0.2237821
         },
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 17.1975963,
+          "weight_pct": 17.080551,
           "cost_price": 40.078845035,
-          "current_price": 39.47,
-          "return_pct": -1.5191181999999999
+          "current_price": 39.08,
+          "return_pct": -2.4922001
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 15.5224383,
+          "weight_pct": 15.597193,
           "cost_price": 351.662416835,
-          "current_price": 348.99,
-          "return_pct": -0.7599381
+          "current_price": 349.585,
+          "return_pct": -0.5907418
         },
         {
           "code": "FTNT",
           "name": "飛塔信息",
           "market": "US",
-          "weight_pct": 15.317320200000001,
+          "weight_pct": 15.2482988,
           "cost_price": 196.459735615,
-          "current_price": 200.31,
-          "return_pct": 1.9598237
+          "current_price": 198.79,
+          "return_pct": 1.1861282000000002
         },
         {
           "code": "DRIP",
           "name": "2倍做空標普油氣出口與生產ETF-Direxion",
           "market": "US",
-          "weight_pct": 9.972238899999999,
+          "weight_pct": 10.0090939,
           "cost_price": 42.832990626,
-          "current_price": 42.5,
-          "return_pct": -0.7774162
+          "current_price": 42.525,
+          "return_pct": -0.71905
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 78.0307711
+          "weight_pct": 77.9625412
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 32.5149165
+          "weight_pct": 32.3288498
         },
         {
           "name": "其他",
-          "weight_pct": 29.993416299999996
+          "weight_pct": 30.0364984
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 15.5224383
+          "weight_pct": 15.597193
         }
       ]
     },
@@ -89,38 +89,38 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-24T00:40:58+08:00",
+      "updated_at": "2026-12-24T01:40:56+08:00",
       "invested_pct": 100.0,
       "cash_pct": 0.0,
-      "weighted_return_pct": 0.02790371604069291,
+      "weighted_return_pct": -0.4728275530559185,
       "position_count": 3,
       "positions": [
-        {
-          "code": "FTNT",
-          "name": "飛塔信息",
-          "market": "US",
-          "weight_pct": 40.0102127,
-          "cost_price": 200.36,
-          "current_price": 200.31,
-          "return_pct": -0.024955099999999997
-        },
         {
           "code": "BUG",
           "name": "網絡安全ETF-Global X",
           "market": "US",
-          "weight_pct": 40.0037401,
+          "weight_pct": 39.9715682,
           "cost_price": 60.785,
-          "current_price": 60.76,
-          "return_pct": -0.0411286
+          "current_price": 60.406,
+          "return_pct": -0.6235091
+        },
+        {
+          "code": "FTNT",
+          "name": "飛塔信息",
+          "market": "US",
+          "weight_pct": 39.9071801,
+          "cost_price": 200.36,
+          "current_price": 198.79,
+          "return_pct": -0.7835895
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 19.9860472,
+          "weight_pct": 20.121251700000002,
           "cost_price": 348.043682973,
-          "current_price": 348.99,
-          "return_pct": 0.27189610000000003
+          "current_price": 349.585,
+          "return_pct": 0.4428516
         }
       ],
       "by_market": [
@@ -131,16 +131,16 @@
       ],
       "by_industry": [
         {
-          "name": "計算機",
-          "weight_pct": 40.0102127
+          "name": "其他",
+          "weight_pct": 39.9715682
         },
         {
-          "name": "其他",
-          "weight_pct": 40.0037401
+          "name": "計算機",
+          "weight_pct": 39.9071801
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 19.9860472
+          "weight_pct": 20.121251700000002
         }
       ]
     }
