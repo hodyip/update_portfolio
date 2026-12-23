@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T21:40:58+08:00",
-  "generated_at_utc": "2026-12-23T13:40:58+00:00",
+  "generated_at": "2026-12-23T22:40:58+08:00",
+  "generated_at_utc": "2026-12-23T14:40:58+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,63 +10,63 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-23T21:40:57+08:00",
-      "invested_pct": 57.537692299999996,
-      "cash_pct": 42.462307700000004,
-      "weighted_return_pct": -1.2723917464028025,
+      "updated_at": "2026-12-23T22:40:58+08:00",
+      "invested_pct": 57.6883646,
+      "cash_pct": 42.3116354,
+      "weighted_return_pct": -0.6606776951176204,
       "position_count": 4,
       "positions": [
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 16.9636643,
+          "weight_pct": 17.047426299999998,
           "cost_price": 40.078872235,
-          "current_price": 38.89,
-          "return_pct": -2.9663315999999997
+          "current_price": 39.2212,
+          "return_pct": -2.139961
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 15.510374099999998,
+          "weight_pct": 15.571569599999998,
           "cost_price": 351.662874829,
-          "current_price": 348.38,
-          "return_pct": -0.9335289999999999
+          "current_price": 351.0,
+          "return_pct": -0.1884972
         },
         {
           "code": "FTNT",
           "name": "飛塔信息",
           "market": "US",
-          "weight_pct": 15.0610177,
+          "weight_pct": 15.134208800000001,
           "cost_price": 196.459993556,
-          "current_price": 196.73,
-          "return_pct": 0.1374358
+          "current_price": 198.39,
+          "return_pct": 0.9823916
         },
         {
           "code": "MRNA",
           "name": "Moderna",
           "market": "US",
-          "weight_pct": 10.0026362,
+          "weight_pct": 9.9351599,
           "cost_price": 251.950035231,
-          "current_price": 249.31,
-          "return_pct": -1.0478408
+          "current_price": 248.51,
+          "return_pct": -1.3653640999999999
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 57.537692299999996
+          "weight_pct": 57.6883646
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 32.024682
+          "weight_pct": 32.1816351
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 25.5130103
+          "weight_pct": 25.506729500000002
         }
       ]
     },
@@ -76,45 +76,32 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-23T21:40:58+08:00",
-      "invested_pct": 80.05802980000001,
-      "cash_pct": 19.941970199999986,
-      "weighted_return_pct": 10.0113413583528,
-      "position_count": 2,
+      "updated_at": "2026-12-23T22:40:58+08:00",
+      "invested_pct": 40.1660276,
+      "cash_pct": 59.8339724,
+      "weighted_return_pct": 0.6515645999999999,
+      "position_count": 1,
       "positions": [
-        {
-          "code": "SVIX",
-          "name": "1倍做空短期期貨恐慌指數ETF",
-          "market": "US",
-          "weight_pct": 40.199256500000004,
-          "cost_price": 16.470451263,
-          "current_price": 19.77,
-          "return_pct": 20.033141099999998
-        },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 39.8587733,
-          "cost_price": 348.715,
-          "current_price": 348.38,
-          "return_pct": -0.096067
+          "weight_pct": 40.1660276,
+          "cost_price": 348.727812955,
+          "current_price": 351.0,
+          "return_pct": 0.6515645999999999
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 80.0580298
+          "weight_pct": 40.1660276
         }
       ],
       "by_industry": [
         {
-          "name": "其他",
-          "weight_pct": 40.199256500000004
-        },
-        {
           "name": "醫藥生物",
-          "weight_pct": 39.8587733
+          "weight_pct": 40.1660276
         }
       ]
     }
