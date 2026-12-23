@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:40:58+08:00",
-  "generated_at_utc": "2026-12-23T14:40:58+00:00",
+  "generated_at": "2026-12-23T23:40:59+08:00",
+  "generated_at_utc": "2026-12-23T15:40:59+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,63 +10,67 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-23T22:40:58+08:00",
-      "invested_pct": 57.6883646,
-      "cash_pct": 42.3116354,
-      "weighted_return_pct": -0.6606776951176204,
+      "updated_at": "2026-12-23T23:40:58+08:00",
+      "invested_pct": 52.9775316,
+      "cash_pct": 47.0224684,
+      "weighted_return_pct": -0.2102117064881913,
       "position_count": 4,
       "positions": [
         {
           "code": "NTSK",
           "name": "Netskope",
           "market": "US",
-          "weight_pct": 17.047426299999998,
-          "cost_price": 40.078872235,
-          "current_price": 39.2212,
-          "return_pct": -2.139961
+          "weight_pct": 17.174149999999997,
+          "cost_price": 40.078985787,
+          "current_price": 39.44,
+          "return_pct": -1.5943163
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 15.571569599999998,
-          "cost_price": 351.662874829,
-          "current_price": 351.0,
-          "return_pct": -0.1884972
+          "weight_pct": 15.5277987,
+          "cost_price": 351.663202244,
+          "current_price": 349.3488,
+          "return_pct": -0.6581303000000001
         },
         {
           "code": "FTNT",
           "name": "飛塔信息",
           "market": "US",
-          "weight_pct": 15.134208800000001,
-          "cost_price": 196.459993556,
-          "current_price": 198.39,
-          "return_pct": 0.9823916
+          "weight_pct": 15.272981099999999,
+          "cost_price": 196.460565331,
+          "current_price": 199.76,
+          "return_pct": 1.6794387000000002
         },
         {
-          "code": "MRNA",
-          "name": "Moderna",
+          "code": "DRIP",
+          "name": "2倍做空標普油氣出口與生產ETF-Direxion",
           "market": "US",
-          "weight_pct": 9.9351599,
-          "cost_price": 251.950035231,
-          "current_price": 248.51,
-          "return_pct": -1.3653640999999999
+          "weight_pct": 5.0026018,
+          "cost_price": 43.03,
+          "current_price": 43.1,
+          "return_pct": 0.1626772
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 57.6883646
+          "weight_pct": 52.977531600000006
         }
       ],
       "by_industry": [
         {
           "name": "計算機",
-          "weight_pct": 32.1816351
+          "weight_pct": 32.4471311
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 25.506729500000002
+          "weight_pct": 15.5277987
+        },
+        {
+          "name": "其他",
+          "weight_pct": 5.0026018
         }
       ]
     },
@@ -76,32 +80,32 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-23T22:40:58+08:00",
-      "invested_pct": 40.1660276,
-      "cash_pct": 59.8339724,
-      "weighted_return_pct": 0.6515645999999999,
+      "updated_at": "2026-12-23T23:40:59+08:00",
+      "invested_pct": 40.052756099999996,
+      "cash_pct": 59.947243900000004,
+      "weighted_return_pct": 0.1780721,
       "position_count": 1,
       "positions": [
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 40.1660276,
+          "weight_pct": 40.052756099999996,
           "cost_price": 348.727812955,
-          "current_price": 351.0,
-          "return_pct": 0.6515645999999999
+          "current_price": 349.3488,
+          "return_pct": 0.1780721
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 40.1660276
+          "weight_pct": 40.052756099999996
         }
       ],
       "by_industry": [
         {
           "name": "醫藥生物",
-          "weight_pct": 40.1660276
+          "weight_pct": 40.052756099999996
         }
       ]
     }
