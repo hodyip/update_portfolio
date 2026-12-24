@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T01:40:56+08:00",
-  "generated_at_utc": "2026-12-24T17:40:56+00:00",
+  "generated_at": "2026-12-25T02:40:55+08:00",
+  "generated_at_utc": "2026-12-24T18:40:55+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,89 +10,89 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-25T01:40:55+08:00",
-      "invested_pct": 99.52679030000002,
-      "cash_pct": 0.47320969999998397,
-      "weighted_return_pct": 0.5586072244501261,
+      "updated_at": "2026-12-25T02:40:55+08:00",
+      "invested_pct": 99.526832,
+      "cash_pct": 0.47316800000000114,
+      "weighted_return_pct": 0.5690248234708917,
       "position_count": 6,
       "positions": [
         {
           "code": "CIBR",
           "name": "第一信托納斯達克網絡安全ETF",
           "market": "US",
-          "weight_pct": 20.1742201,
+          "weight_pct": 20.2012562,
           "cost_price": 118.239693198,
-          "current_price": 119.03,
-          "return_pct": 0.6683938
+          "current_price": 119.2,
+          "return_pct": 0.8121695999999999
         },
         {
           "code": "GDX",
           "name": "黃金礦業ETF-VanEck",
           "market": "US",
-          "weight_pct": 20.0557291,
+          "weight_pct": 20.0436493,
           "cost_price": 77.724902689,
-          "current_price": 77.76,
-          "return_pct": 0.0451558
+          "current_price": 77.72,
+          "return_pct": -0.0063077
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 16.099014,
+          "weight_pct": 16.0797455,
           "cost_price": 351.664601191,
-          "current_price": 360.68,
-          "return_pct": 2.5636356
+          "current_price": 360.28,
+          "return_pct": 2.4498908
         },
         {
           "code": "FTNT",
           "name": "飛塔信息",
           "market": "US",
-          "weight_pct": 15.4535089,
+          "weight_pct": 15.477417099999998,
           "cost_price": 196.45369603,
-          "current_price": 201.81,
-          "return_pct": 2.7264969
+          "current_price": 202.14,
+          "return_pct": 2.8944754
         },
         {
           "code": "LSCC",
           "name": "萊迪思半導體",
           "market": "US",
-          "weight_pct": 14.930799799999999,
+          "weight_pct": 14.9270712,
           "cost_price": 187.41,
-          "current_price": 185.43,
-          "return_pct": -1.0565071000000001
+          "current_price": 185.4,
+          "return_pct": -1.0725148
         },
         {
           "code": "BB",
           "name": "黑莓",
           "market": "US",
-          "weight_pct": 12.813518400000001,
+          "weight_pct": 12.797692699999999,
           "cost_price": 13.35032061,
-          "current_price": 13.075,
-          "return_pct": -2.0622771
+          "current_price": 13.06,
+          "return_pct": -2.1746339999999997
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.5267903
+          "weight_pct": 99.526832
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 40.2299492
+          "weight_pct": 40.2449055
         },
         {
           "name": "計算機",
-          "weight_pct": 28.267027300000002
+          "weight_pct": 28.2751098
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 16.099014
+          "weight_pct": 16.0797455
         },
         {
           "name": "電子",
-          "weight_pct": 14.930799799999999
+          "weight_pct": 14.9270712
         }
       ]
     },
@@ -102,45 +102,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-25T01:40:56+08:00",
-      "invested_pct": 99.7344933,
-      "cash_pct": 0.2655067000000031,
-      "weighted_return_pct": -0.596227544575574,
+      "updated_at": "2026-12-25T02:40:55+08:00",
+      "invested_pct": 99.78010940000001,
+      "cash_pct": 0.21989059999998517,
+      "weighted_return_pct": 1.0148880745682036,
       "position_count": 2,
       "positions": [
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 50.773973500000004,
-          "cost_price": 353.118646739,
-          "current_price": 360.68,
-          "return_pct": 2.1413067
+          "weight_pct": 50.824725400000005,
+          "cost_price": 353.121517916,
+          "current_price": 360.28,
+          "return_pct": 2.0272008
         },
         {
-          "code": "BB",
-          "name": "黑莓",
+          "code": "MP",
+          "name": "MP Materials",
           "market": "US",
-          "weight_pct": 48.9605198,
-          "cost_price": 13.540124616,
-          "current_price": 13.075,
-          "return_pct": -3.4351576
+          "weight_pct": 48.955384,
+          "cost_price": 41.575,
+          "current_price": 41.56,
+          "return_pct": -0.0360794
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.73449330000001
+          "weight_pct": 99.7801094
         }
       ],
       "by_industry": [
         {
           "name": "醫藥生物",
-          "weight_pct": 50.773973500000004
+          "weight_pct": 50.824725400000005
         },
         {
-          "name": "計算機",
-          "weight_pct": 48.9605198
+          "name": "有色金屬",
+          "weight_pct": 48.955384
         }
       ]
     }
