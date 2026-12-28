@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T23:41:00+08:00",
-  "generated_at_utc": "2026-12-28T15:41:00+00:00",
+  "generated_at": "2026-12-29T00:40:57+08:00",
+  "generated_at_utc": "2026-12-28T16:40:57+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,98 +10,85 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-28T23:40:59+08:00",
-      "invested_pct": 99.1345373,
-      "cash_pct": 0.8654626999999948,
-      "weighted_return_pct": 0.969966476792395,
-      "position_count": 7,
+      "updated_at": "2026-12-29T00:40:56+08:00",
+      "invested_pct": 99.482551,
+      "cash_pct": 0.5174489999999992,
+      "weighted_return_pct": -0.0425377491871347,
+      "position_count": 6,
       "positions": [
-        {
-          "code": "ANF",
-          "name": "愛芬奇",
-          "market": "US",
-          "weight_pct": 20.028057099999998,
-          "cost_price": 196.449986952,
-          "current_price": 197.28,
-          "return_pct": 0.422506
-        },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.0035095,
-          "cost_price": 79.795,
-          "current_price": 79.775,
-          "return_pct": -0.0250642
+          "weight_pct": 20.1172191,
+          "cost_price": 79.794998849,
+          "current_price": 79.695,
+          "return_pct": -0.1253197
         },
         {
-          "code": "CRL",
-          "name": "查爾斯河實驗室",
+          "code": "ANF",
+          "name": "愛芬奇",
           "market": "US",
-          "weight_pct": 16.3690373,
-          "cost_price": 351.66628007,
-          "current_price": 362.97,
-          "return_pct": 3.2143314999999997
-        },
-        {
-          "code": "DLTR",
-          "name": "美元樹公司",
-          "market": "US",
-          "weight_pct": 14.981992499999999,
-          "cost_price": 155.358826012,
-          "current_price": 155.19,
-          "return_pct": -0.10866840000000001
+          "weight_pct": 19.809306,
+          "cost_price": 196.449706948,
+          "current_price": 193.76,
+          "return_pct": -1.369158
         },
         {
           "code": "TMF",
           "name": "3倍做多20年期以上國債ETF-Direxion",
           "market": "US",
-          "weight_pct": 11.996551799999999,
-          "cost_price": 28.04,
-          "current_price": 28.02,
-          "return_pct": -0.07132669999999999
+          "weight_pct": 17.9794713,
+          "cost_price": 28.039999409,
+          "current_price": 27.9303,
+          "return_pct": -0.3912247
+        },
+        {
+          "code": "CRL",
+          "name": "查爾斯河實驗室",
+          "market": "US",
+          "weight_pct": 16.4181268,
+          "cost_price": 351.666295943,
+          "current_price": 361.585,
+          "return_pct": 2.8204875
+        },
+        {
+          "code": "DLTR",
+          "name": "美元樹公司",
+          "market": "US",
+          "weight_pct": 14.9126701,
+          "cost_price": 155.358935764,
+          "current_price": 153.45,
+          "return_pct": -1.2287261
         },
         {
           "code": "SQQQ",
           "name": "三倍做空納指ETF-ProShares",
           "market": "US",
-          "weight_pct": 10.1616027,
-          "cost_price": 38.910448771,
-          "current_price": 39.025,
-          "return_pct": 0.2943971
-        },
-        {
-          "code": "FTNT",
-          "name": "飛塔信息",
-          "market": "US",
-          "weight_pct": 5.5937864,
-          "cost_price": 189.498377314,
-          "current_price": 201.38,
-          "return_pct": 6.2700393
+          "weight_pct": 10.245757699999999,
+          "cost_price": 38.910450999,
+          "current_price": 39.0799,
+          "return_pct": 0.43548450000000005
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.1345373
+          "weight_pct": 99.482551
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 42.161664
+          "weight_pct": 48.3424481
         },
         {
           "name": "商業貿易",
-          "weight_pct": 35.010049599999995
+          "weight_pct": 34.7219761
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 16.3690373
-        },
-        {
-          "name": "計算機",
-          "weight_pct": 5.5937864
+          "weight_pct": 16.4181268
         }
       ]
     },
@@ -111,32 +98,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-28T23:41:00+08:00",
-      "invested_pct": 50.2982666,
-      "cash_pct": 49.7017334,
-      "weighted_return_pct": 2.7898525,
-      "position_count": 1,
+      "updated_at": "2026-12-29T00:40:57+08:00",
+      "invested_pct": 75.1358189,
+      "cash_pct": 24.864181099999996,
+      "weighted_return_pct": 1.0312642263268366,
+      "position_count": 2,
       "positions": [
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 50.2982666,
+          "weight_pct": 50.424543899999996,
           "cost_price": 353.118514457,
-          "current_price": 362.97,
-          "return_pct": 2.7898525
+          "current_price": 361.585,
+          "return_pct": 2.3976329
+        },
+        {
+          "code": "ANF",
+          "name": "愛芬奇",
+          "market": "US",
+          "weight_pct": 24.711275,
+          "cost_price": 197.225,
+          "current_price": 193.76,
+          "return_pct": -1.7568766999999998
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 50.2982666
+          "weight_pct": 75.13581889999999
         }
       ],
       "by_industry": [
         {
           "name": "醫藥生物",
-          "weight_pct": 50.2982666
+          "weight_pct": 50.424543899999996
+        },
+        {
+          "name": "商業貿易",
+          "weight_pct": 24.711275
         }
       ]
     }
