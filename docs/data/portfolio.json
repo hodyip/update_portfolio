@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:41:02+08:00",
-  "generated_at_utc": "2026-12-29T14:41:02+00:00",
+  "generated_at": "2026-12-29T23:40:58+08:00",
+  "generated_at_utc": "2026-12-29T15:40:58+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,76 +10,80 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-29T22:41:00+08:00",
-      "invested_pct": 81.4693708,
-      "cash_pct": 18.530629200000007,
-      "weighted_return_pct": -0.2924287464698355,
+      "updated_at": "2026-12-29T23:40:57+08:00",
+      "invested_pct": 94.32959530000001,
+      "cash_pct": 5.670404699999992,
+      "weighted_return_pct": -0.6070581492621596,
       "position_count": 5,
       "positions": [
+        {
+          "code": "PBR",
+          "name": "巴西石油公司",
+          "market": "US",
+          "weight_pct": 22.8802748,
+          "cost_price": 16.787813835,
+          "current_price": 16.715,
+          "return_pct": -0.43373029999999996
+        },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.1584793,
-          "cost_price": 79.794998849,
-          "current_price": 79.404907,
-          "return_pct": -0.4888675
+          "weight_pct": 20.2294497,
+          "cost_price": 79.794870873,
+          "current_price": 79.3803,
+          "return_pct": -0.5195458
         },
         {
           "code": "ANF",
           "name": "愛芬奇",
           "market": "US",
-          "weight_pct": 19.7713076,
-          "cost_price": 196.449706948,
-          "current_price": 192.29,
-          "return_pct": -2.1174412
+          "weight_pct": 19.7533521,
+          "cost_price": 196.449705566,
+          "current_price": 191.43,
+          "return_pct": -2.5552115
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 16.5125893,
-          "cost_price": 351.666295943,
-          "current_price": 361.6,
-          "return_pct": 2.8247529
+          "weight_pct": 16.548343900000003,
+          "cost_price": 351.665353025,
+          "current_price": 361.135,
+          "return_pct": 2.6928007
         },
         {
           "code": "DLTR",
           "name": "美元樹公司",
           "market": "US",
-          "weight_pct": 14.974391500000001,
-          "cost_price": 155.358935764,
-          "current_price": 153.21,
-          "return_pct": -1.3832071
-        },
-        {
-          "code": "TZA",
-          "name": "3倍做空小盤股ETF-Direxion",
-          "market": "US",
-          "weight_pct": 10.0526031,
-          "cost_price": 51.13,
-          "current_price": 51.2299,
-          "return_pct": 0.19538429999999998
+          "weight_pct": 14.918174800000001,
+          "cost_price": 155.359730263,
+          "current_price": 152.14,
+          "return_pct": -2.0724355
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 81.4693708
+          "weight_pct": 94.32959530000001
         }
       ],
       "by_industry": [
         {
           "name": "商業貿易",
-          "weight_pct": 34.745699099999996
+          "weight_pct": 34.671526899999996
+        },
+        {
+          "name": "採掘",
+          "weight_pct": 22.8802748
         },
         {
           "name": "其他",
-          "weight_pct": 30.2110824
+          "weight_pct": 20.2294497
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 16.5125893
+          "weight_pct": 16.548343900000003
         }
       ]
     },
@@ -89,45 +93,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-29T22:41:02+08:00",
-      "invested_pct": 89.9539238,
-      "cash_pct": 10.046076200000002,
-      "weighted_return_pct": -0.4799972721304057,
+      "updated_at": "2026-12-29T23:40:58+08:00",
+      "invested_pct": 89.978665,
+      "cash_pct": 10.021334999999993,
+      "weighted_return_pct": -0.2033904992315549,
       "position_count": 2,
       "positions": [
         {
           "code": "PBR",
           "name": "巴西石油公司",
           "market": "US",
-          "weight_pct": 59.96214749999999,
+          "weight_pct": 60.0479842,
           "cost_price": 16.615,
-          "current_price": 16.65,
-          "return_pct": 0.210653
+          "current_price": 16.715,
+          "return_pct": 0.6018658
         },
         {
           "code": "SQQQ",
           "name": "三倍做空納指ETF-ProShares",
           "market": "US",
-          "weight_pct": 29.9917763,
+          "weight_pct": 29.930680799999998,
           "cost_price": 39.158666385,
-          "current_price": 38.43,
-          "return_pct": -1.8608049000000002
+          "current_price": 38.4464,
+          "return_pct": -1.818924
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 89.9539238
+          "weight_pct": 89.978665
         }
       ],
       "by_industry": [
         {
           "name": "採掘",
-          "weight_pct": 59.96214749999999
+          "weight_pct": 60.0479842
         },
         {
           "name": "其他",
-          "weight_pct": 29.9917763
+          "weight_pct": 29.930680799999998
         }
       ]
     }
