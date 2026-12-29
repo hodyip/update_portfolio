@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:41:01+08:00",
-  "generated_at_utc": "2026-12-29T19:41:01+00:00",
+  "generated_at": "2026-12-30T04:41:06+08:00",
+  "generated_at_utc": "2026-12-29T20:41:06+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,80 +10,80 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-30T03:41:01+08:00",
-      "invested_pct": 99.33447269999999,
-      "cash_pct": 0.6655273000000079,
-      "weighted_return_pct": -0.6657308095035046,
+      "updated_at": "2026-12-30T04:41:06+08:00",
+      "invested_pct": 99.3324099,
+      "cash_pct": 0.6675900999999982,
+      "weighted_return_pct": -0.963992362223174,
       "position_count": 5,
       "positions": [
         {
           "code": "PBR",
           "name": "巴西石油公司",
           "market": "US",
-          "weight_pct": 22.9949404,
+          "weight_pct": 22.9631823,
           "cost_price": 16.787837331,
-          "current_price": 16.79,
-          "return_pct": 0.0128824
+          "current_price": 16.715,
+          "return_pct": -0.4338696
         },
         {
           "code": "CRL",
           "name": "查爾斯河實驗室",
           "market": "US",
-          "weight_pct": 21.5121995,
+          "weight_pct": 21.6100452,
           "cost_price": 354.029505861,
-          "current_price": 360.06,
-          "return_pct": 1.7033874
+          "current_price": 360.58,
+          "return_pct": 1.8502679000000002
         },
         {
           "code": "TLT",
           "name": "20+年以上美國國債ETF-iShares",
           "market": "US",
-          "weight_pct": 20.2588976,
+          "weight_pct": 20.306343499999997,
           "cost_price": 79.794894584,
-          "current_price": 79.43,
-          "return_pct": -0.4572906
+          "current_price": 79.37,
+          "return_pct": -0.5324833999999999
         },
         {
           "code": "ANF",
           "name": "愛芬奇",
           "market": "US",
-          "weight_pct": 19.7605018,
+          "weight_pct": 19.5930987,
           "cost_price": 196.450584161,
-          "current_price": 191.365,
-          "return_pct": -2.5887346
+          "current_price": 189.1575,
+          "return_pct": -3.7124268000000002
         },
         {
           "code": "DLTR",
           "name": "美元樹公司",
           "market": "US",
-          "weight_pct": 14.807933400000001,
+          "weight_pct": 14.8597402,
           "cost_price": 155.359793551,
-          "current_price": 150.885,
-          "return_pct": -2.8802777
+          "current_price": 150.945,
+          "return_pct": -2.8416577
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.33447269999999
+          "weight_pct": 99.3324099
         }
       ],
       "by_industry": [
         {
           "name": "商業貿易",
-          "weight_pct": 34.568435199999996
+          "weight_pct": 34.452838899999996
         },
         {
           "name": "採掘",
-          "weight_pct": 22.9949404
+          "weight_pct": 22.9631823
         },
         {
           "name": "醫藥生物",
-          "weight_pct": 21.5121995
+          "weight_pct": 21.6100452
         },
         {
           "name": "其他",
-          "weight_pct": 20.2588976
+          "weight_pct": 20.306343499999997
         }
       ]
     },
@@ -93,45 +93,45 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-30T03:41:01+08:00",
-      "invested_pct": 99.0506841,
-      "cash_pct": 0.949315900000002,
-      "weighted_return_pct": 0.49656442150910757,
+      "updated_at": "2026-12-30T04:41:06+08:00",
+      "invested_pct": 99.04991150000001,
+      "cash_pct": 0.9500884999999926,
+      "weighted_return_pct": 0.40957254502783874,
       "position_count": 2,
       "positions": [
         {
           "code": "PBR",
           "name": "巴西石油公司",
           "market": "US",
-          "weight_pct": 60.230569599999995,
+          "weight_pct": 60.001749000000004,
           "cost_price": 16.615007927,
-          "current_price": 16.7924,
-          "return_pct": 1.0676617
+          "current_price": 16.715,
+          "return_pct": 0.6018178
         },
         {
           "code": "RBRK",
           "name": "Rubrik",
           "market": "US",
-          "weight_pct": 38.8201145,
+          "weight_pct": 39.0481625,
           "cost_price": 148.905,
-          "current_price": 148.325,
-          "return_pct": -0.3895101
+          "current_price": 149.075,
+          "return_pct": 0.1141668
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.0506841
+          "weight_pct": 99.0499115
         }
       ],
       "by_industry": [
         {
           "name": "採掘",
-          "weight_pct": 60.230569599999995
+          "weight_pct": 60.001749000000004
         },
         {
           "name": "計算機",
-          "weight_pct": 38.8201145
+          "weight_pct": 39.0481625
         }
       ]
     }
