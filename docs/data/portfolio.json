@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T04:41:11+08:00",
-  "generated_at_utc": "2026-12-30T20:41:11+00:00",
+  "generated_at": "2026-12-31T21:40:55+08:00",
+  "generated_at_utc": "2026-12-31T13:40:55+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,85 +10,85 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-31T04:41:10+08:00",
-      "invested_pct": 99.7372362,
-      "cash_pct": 0.2627638000000019,
-      "weighted_return_pct": 1.754402005114104,
+      "updated_at": "2026-12-31T21:40:54+08:00",
+      "invested_pct": 89.5644862,
+      "cash_pct": 10.435513799999995,
+      "weighted_return_pct": 1.9661971127537878,
       "position_count": 6,
       "positions": [
         {
           "code": "BB",
           "name": "黑莓",
           "market": "US",
-          "weight_pct": 20.6366866,
+          "weight_pct": 20.770666,
           "cost_price": 14.227028659,
-          "current_price": 14.335,
-          "return_pct": 0.7589170000000001
-        },
-        {
-          "code": "BUG",
-          "name": "網絡安全ETF-Global X",
-          "market": "US",
-          "weight_pct": 20.2149421,
-          "cost_price": 64.549693404,
-          "current_price": 65.87,
-          "return_pct": 2.0454111
+          "current_price": 14.46,
+          "return_pct": 1.6375263000000002
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 18.5470922,
+          "weight_pct": 18.485574900000003,
           "cost_price": 51.979188081,
-          "current_price": 54.01,
-          "return_pct": 3.9069712
+          "current_price": 53.95,
+          "return_pct": 3.7915404
         },
         {
           "code": "SQQQ",
           "name": "三倍做空納指ETF-ProShares",
           "market": "US",
-          "weight_pct": 15.2315957,
+          "weight_pct": 15.184650999999999,
           "cost_price": 39.429955268,
-          "current_price": 40.0851,
-          "return_pct": 1.6615406
+          "current_price": 40.05,
+          "return_pct": 1.5725220000000002
         },
         {
           "code": "ESLT",
           "name": "埃爾比特系統",
           "market": "US",
-          "weight_pct": 15.0291782,
+          "weight_pct": 15.018415500000001,
           "cost_price": 844.258516977,
-          "current_price": 850.8575,
-          "return_pct": 0.7816306000000001
+          "current_price": 852.13,
+          "return_pct": 0.9323546
         },
         {
           "code": "FAZ",
           "name": "3倍做空金融指數ETF-Direxion",
           "market": "US",
-          "weight_pct": 10.077741399999999,
+          "weight_pct": 10.105178800000001,
           "cost_price": 34.113904593,
-          "current_price": 34.4,
-          "return_pct": 0.8386474999999999
+          "current_price": 34.57,
+          "return_pct": 1.336978
+        },
+        {
+          "code": "BUG",
+          "name": "網絡安全ETF-Global X",
+          "market": "US",
+          "weight_pct": 10.0,
+          "cost_price": 64.549693404,
+          "current_price": 65.88,
+          "return_pct": 2.060903
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 99.7372362
+          "weight_pct": 89.5644862
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 64.0713714
+          "weight_pct": 53.775404699999996
         },
         {
           "name": "計算機",
-          "weight_pct": 20.6366866
+          "weight_pct": 20.770666
         },
         {
           "name": "國防軍工",
-          "weight_pct": 15.0291782
+          "weight_pct": 15.018415500000001
         }
       ]
     },
@@ -98,54 +98,54 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2026-12-31T04:41:11+08:00",
-      "invested_pct": 100.0,
-      "cash_pct": 0.0,
-      "weighted_return_pct": 0.16451041946745248,
+      "updated_at": "2026-12-31T21:40:55+08:00",
+      "invested_pct": 99.99999989999999,
+      "cash_pct": 1.000000082740371e-07,
+      "weighted_return_pct": 0.6746174712313423,
       "position_count": 3,
       "positions": [
         {
           "code": "BB",
           "name": "黑莓",
           "market": "US",
-          "weight_pct": 39.105024799999995,
+          "weight_pct": 39.2410873,
           "cost_price": 14.5901,
-          "current_price": 14.335,
-          "return_pct": -1.7484459
+          "current_price": 14.46,
+          "return_pct": -0.8917005
         },
         {
           "code": "UVIX",
           "name": "2倍做多恐慌指數期貨ETF",
           "market": "US",
-          "weight_pct": 30.5584268,
+          "weight_pct": 30.6134947,
           "cost_price": 29.102225672,
-          "current_price": 29.145,
-          "return_pct": 0.1469796
+          "current_price": 29.35,
+          "return_pct": 0.8513931
         },
         {
           "code": "TZA",
           "name": "3倍做空小盤股ETF-Direxion",
           "market": "US",
-          "weight_pct": 30.3365484,
+          "weight_pct": 30.145417899999998,
           "cost_price": 52.61668557,
-          "current_price": 54.01,
-          "return_pct": 2.6480467
+          "current_price": 53.95,
+          "return_pct": 2.5340145
         }
       ],
       "by_market": [
         {
           "name": "美股",
-          "weight_pct": 100.0
+          "weight_pct": 99.9999999
         }
       ],
       "by_industry": [
         {
           "name": "其他",
-          "weight_pct": 60.894975200000005
+          "weight_pct": 60.7589126
         },
         {
           "name": "計算機",
-          "weight_pct": 39.105024799999995
+          "weight_pct": 39.2410873
         }
       ]
     }
