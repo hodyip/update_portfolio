@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T00:40:54+08:00",
-  "generated_at_utc": "2027-01-01T16:40:54+00:00",
+  "generated_at": "2027-01-02T01:41:12+08:00",
+  "generated_at_utc": "2027-01-01T17:41:12+00:00",
   "timezone_label": "HKT",
   "stale_hours": 3.0,
   "portfolios": [
@@ -10,7 +10,7 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2027-01-02T00:40:54+08:00",
+      "updated_at": "2027-01-02T01:41:11+08:00",
       "invested_pct": 75.0544487,
       "cash_pct": 24.945551300000005,
       "weighted_return_pct": 4.357923835964998,
@@ -98,7 +98,7 @@
       "ok": true,
       "error": null,
       "stale": false,
-      "updated_at": "2027-01-02T00:40:54+08:00",
+      "updated_at": "2027-01-02T01:41:12+08:00",
       "invested_pct": 99.82686220000001,
       "cash_pct": 0.17313779999999213,
       "weighted_return_pct": -1.849878237742642,
